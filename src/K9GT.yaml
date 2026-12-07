@@ -1,0 +1,16 @@
+---
+- name: YAML and TAG directives in the same document
+  from: https://github.com/yaml/yaml-test-suite/issues/60
+  tags: directive tag
+  yaml: |
+    %YAML 1.2
+    %TAG !e! tag:yaml.org,2002:
+    --- !e!str 123
+  tree: |
+    +STR
+     +DOC ---
+      =VAL <tag:yaml.org,2002:str> :123
+     -DOC
+    -STR
+  json: |
+    "123"
