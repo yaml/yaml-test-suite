@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 5.3. Block Structure Indicators
   from: http://www.yaml.org/spec/1.2/spec.html#id2772312
-  tags: explicit-key spec mapping sequence
+  tags: explicit-key mapping sequence spec
+  what:
+    Block structure indicators distinguish sequence entries, explicit mapping
+    pairs and implicit mapping pairs.
+  spec:
+    4:c-sequence-entry
+    5:c-mapping-key
+    6:c-mapping-value
   yaml: |
     sequence:
     - one

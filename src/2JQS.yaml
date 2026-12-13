@@ -1,7 +1,13 @@
 ---
 - name: Block Mapping with Missing Keys
   from: NimYAML tests
-  tags: duplicate-key mapping empty-key
+  tags: duplicate-key empty-key mapping unit
+  what:
+    Each leading value indicator in a block mapping emits an empty key, even
+    when another entry has the same empty key.
+  spec:
+    193:ns-s-block-map-implicit-key
+    105:e-scalar
   yaml: |
     : a
     : b

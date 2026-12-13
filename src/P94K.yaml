@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 6.11. Multi-Line Comments
   from: http://www.yaml.org/spec/1.2/spec.html#id2780696
-  tags: spec comment
+  tags: comment spec unit
+  what:
+    Consecutive comment lines can separate a block mapping colon from its
+    indented value.
+  spec:
+    79:s-l-comments
+    78:l-comment
+    81:s-separate-lines
   yaml: |
     key:    # Comment
             # lines

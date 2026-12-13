@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 8.18. Implicit Block Mapping Entries
   from: http://www.yaml.org/spec/1.2/spec.html#id2798896
-  tags: empty-key spec mapping
+  tags: empty-key mapping spec unit
+  what:
+    Implicit block entries cover an inline value, a pair with both nodes empty
+    and an indentless sequence value.
+  spec:
+    192:ns-l-block-map-implicit-entry
+    194:c-l-block-map-implicit-value
+    106:e-node
   yaml: |
     plain key: in-line value
     : # Both empty

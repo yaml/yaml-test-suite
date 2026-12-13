@@ -1,7 +1,13 @@
 ---
 - name: Document start on last line
-  from: '@perlpunk'
-  tags: header
+  from: perlpunk
+  tags: header unit
+  what:
+    A last-line document start marker introduces an empty document after a
+    nonempty document.
+  spec:
+    208:l-explicit-document
+    106:e-node
   yaml: |
     ---
     a: b

@@ -1,7 +1,12 @@
 ---
 - name: Comment without whitespace after doublequoted scalar
-  from: '@perlpunk'
-  tags: comment error double whitespace
+  from: perlpunk
+  tags: comment double error unit whitespace
+  what:
+    A comment after a double-quoted scalar requires separation before the hash.
+  spec:
+    77:s-b-comment
+    66:s-separate-in-line
   fail: true
   yaml: |
     key: "value"# invalid comment

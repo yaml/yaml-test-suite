@@ -1,7 +1,13 @@
 ---
 - name: Directive without document
   from: AdaYaml tests
-  tags: error directive document
+  tags: directive document error unit
+  what:
+    A document end marker cannot stand in for the explicit start required after
+    a YAML directive.
+  spec:
+    209:l-directive-document
+    203:c-directives-end
   fail: true
   yaml: |
     %YAML 1.2

@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 6.21. Local Tag Prefix
   from: http://www.yaml.org/spec/1.2/spec.html#id2783499
-  tags: local-tag spec directive tag
+  tags: directive local-tag spec tag unit
+  what:
+    A named handle with a local prefix expands the shorthand suffix
+    independently in each document.
+  spec:
+    94:c-ns-local-tag-prefix
+    88:ns-tag-directive
+    99:c-ns-shorthand-tag
   yaml: |
     %TAG !m! !my-
     --- # Bulb here

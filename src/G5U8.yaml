@@ -1,7 +1,13 @@
 ---
 - name: Plain dashes in flow sequence
-  from: '@ingydotnet'
-  tags: flow sequence
+  from: ingydotnet
+  tags: flow sequence unit
+  what:
+    A bare dash before a comma or closing bracket cannot be a plain flow
+    sequence entry.
+  spec:
+    126:ns-plain-first
+    129:ns-plain-safe-in
   fail: true
   yaml: |
     ---

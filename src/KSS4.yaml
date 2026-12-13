@@ -1,7 +1,14 @@
 ---
 - name: Scalars on --- line
-  from: '@perlpunk'
-  tags: anchor header scalar 1.3-err
+  from: perlpunk
+  tags: 1.3-err anchor header scalar unit
+  what:
+    A document start marker can share its line with a double-quoted scalar or an
+    anchored plain scalar.
+  spec:
+    208:l-explicit-document
+    101:c-ns-anchor-property
+    116:nb-double-multi-line
   yaml: |
     --- "quoted
     string"

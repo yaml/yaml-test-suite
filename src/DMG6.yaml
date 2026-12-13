@@ -1,7 +1,13 @@
 ---
 - name: Wrong indendation in Map
-  from: '@perlpunk'
-  tags: error mapping indent
+  from: perlpunk
+  tags: error indent mapping unit
+  what:
+    A nested mapping key with insufficient indentation cannot start a sibling at
+    an intermediate level.
+  spec:
+    63:s-indent
+    187:l+block-mapping
   fail: true
   yaml: |
     key:

@@ -1,7 +1,13 @@
 ---
 - name: Invalid scalar at the end of sequence
-  from: '@perlpunk'
-  tags: error mapping sequence
+  from: perlpunk
+  tags: error mapping sequence unit
+  what:
+    A plain line at the sibling indentation of block sequence entries must have
+    an entry indicator.
+  spec:
+    183:l+block-sequence
+    184:c-l-block-seq-entry
   fail: true
   yaml: |
     key:

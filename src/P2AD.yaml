@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 8.1. Block Scalar Header
   from: http://www.yaml.org/spec/1.2/spec.html#id2793888
-  tags: spec literal folded comment scalar
+  tags: comment folded literal scalar spec unit
+  what:
+    Literal and folded headers can have neither, either or both indicators and
+    can end with a separated comment.
+  spec:
+    162:c-b-block-header
+    163:c-indentation-indicator
+    164:c-chomping-indicator
   yaml: |
     - | # Empty header↓
      literal

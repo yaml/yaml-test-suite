@@ -1,7 +1,12 @@
 ---
 - name: Anchor with unicode character
   from: https://github.com/yaml/pyyaml/issues/94
-  tags: anchor
+  tags: anchor unit
+  what:
+    A non-ASCII character can form an anchor name on a sequence entry.
+  spec:
+    102:ns-anchor-char
+    103:ns-anchor-name
   yaml: |
     ---
     - &😁 unicode anchor

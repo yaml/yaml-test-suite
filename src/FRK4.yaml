@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 7.3. Completely Empty Flow Nodes
   from: http://www.yaml.org/spec/1.2/spec.html#id2786868
-  tags: empty-key explicit-key spec flow mapping
+  tags: empty-key explicit-key flow mapping spec unit
+  what:
+    A flow mapping can contain an explicit key with an empty value and a
+    separate pair with an empty key.
+  spec:
+    143:ns-flow-map-explicit-entry
+    146:c-ns-flow-map-empty-key-entry
+    106:e-node
   yaml: |
     {
       ? foo :,

@@ -1,7 +1,12 @@
 ---
 - name: Tab after document header
-  from: '@perlpunk'
-  tags: header whitespace
+  from: perlpunk
+  tags: header unit whitespace
+  what:
+    A tab can separate a document start marker from a scalar on the same line.
+  spec:
+    203:c-directives-end
+    66:s-separate-in-line
   yaml: |
     ---»scalar
   tree: |

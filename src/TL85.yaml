@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 6.8. Flow Folding
   from: http://www.yaml.org/spec/1.2/spec.html#id2779950
-  tags: double spec whitespace scalar upto-1.2
+  tags: double scalar spec unit upto-1.2 whitespace
+  what:
+    Double-quoted flow folding discards mixed continuation whitespace and
+    preserves line feeds contributed by empty lines.
+  spec:
+    74:s-flow-folded
+    69:s-flow-line-prefix
   yaml: |
     "
       foo␣

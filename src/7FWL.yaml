@@ -1,7 +1,12 @@
 ---
 - name: Spec Example 6.24. Verbatim Tags
   from: http://www.yaml.org/spec/1.2/spec.html#id2784370
-  tags: mapping spec tag unknown-tag
+  tags: mapping spec tag unit unknown-tag
+  what:
+    Verbatim global and local tag spellings apply directly to mapping keys or
+    values without handle expansion.
+  spec:
+    98:c-verbatim-tag
   yaml: |
     !<tag:yaml.org,2002:str> foo :
       !<!bar> baz

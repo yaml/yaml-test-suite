@@ -1,7 +1,14 @@
 ---
 - name: Node anchor not indented
-  from: https://gist.github.com/anonymous/f192e7dab6da31831f264dbf1947cb83 via @ingydotnet
-  tags: anchor error indent tag
+  from: https://gist.github.com/anonymous/f192e7dab6da31831f264dbf1947cb83 via ingydotnet
+  tags: anchor error indent tag unit
+  what:
+    A tag on an unindented continuation line cannot join the anchor decorating a
+    nested mapping value.
+  spec:
+    63:s-indent
+    96:c-ns-properties
+    200:s-l+block-collection
   fail: true
   yaml: |
     key: &x

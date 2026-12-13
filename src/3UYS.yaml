@@ -1,7 +1,11 @@
 ---
 - name: Escaped slash in double quotes
-  from: '@perlpunk'
-  tags: double
+  from: perlpunk
+  tags: double unit
+  what:
+    An escaped slash in a double-quoted scalar decodes to a single slash.
+  spec:
+    53:ns-esc-slash
   yaml: |
     escaped slash: "a\/b"
   tree: |

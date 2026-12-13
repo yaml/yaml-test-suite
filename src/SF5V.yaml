@@ -1,7 +1,12 @@
 ---
 - name: Duplicate YAML directive
-  from: '@perlpunk'
-  tags: directive error
+  from: perlpunk
+  tags: directive error unit
+  what:
+    A document cannot declare the YAML version twice.
+  spec:
+    86:ns-yaml-directive
+    209:l-directive-document
   fail: true
   yaml: |
     %YAML 1.2

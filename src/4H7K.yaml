@@ -1,7 +1,12 @@
 ---
 - name: Flow sequence with invalid extra closing bracket
-  from: '@perlpunk'
-  tags: error flow sequence
+  from: perlpunk
+  tags: error flow sequence unit
+  what:
+    An extra closing bracket after a complete flow sequence is invalid.
+  spec:
+    137:c-flow-sequence
+    208:l-explicit-document
   fail: true
   yaml: |
     ---

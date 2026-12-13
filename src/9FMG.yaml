@@ -1,7 +1,13 @@
 ---
 - name: Multi-level Mapping Indent
   from: https://github.com/ingydotnet/yaml-pegex-pm/blob/master/test/indent.tml
-  tags: mapping indent
+  tags: indent mapping unit
+  what:
+    Nested block mappings can dedent one level for a sibling key and later
+    return to the root mapping.
+  spec:
+    187:l+block-mapping
+    63:s-indent
   yaml: |
     a:
       b:

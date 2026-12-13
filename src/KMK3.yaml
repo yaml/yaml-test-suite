@@ -1,7 +1,13 @@
 ---
 - name: Block Submapping
   from: https://github.com/ingydotnet/yaml-pegex-pm/blob/master/test/mapping.tml
-  tags: mapping
+  tags: mapping unit
+  what:
+    Dedenting after a nested block mapping resumes entries in its parent
+    mapping.
+  spec:
+    187:l+block-mapping
+    194:c-l-block-map-implicit-value
   yaml: |
     foo:
       bar: 1

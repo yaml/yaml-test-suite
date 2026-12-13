@@ -1,7 +1,13 @@
 ---
 - name: Question mark edge cases
-  from: '@ingydotnet'
-  tags: edge empty-key
+  from: ingydotnet
+  tags: edge empty-key unit
+  what:
+    An explicit mapping key nested in a block sequence can start with a colon
+    followed by a scalar.
+  spec:
+    190:c-l-block-map-explicit-key
+    195:ns-l-compact-mapping
   yaml: |
     - ? : x
   tree: |
@@ -22,7 +28,13 @@
     - ? : x
       :
 
-- yaml: |
+- what:
+    An explicit block mapping key can itself be a compact mapping with an empty
+    flow sequence as its key.
+  spec:
+    190:c-l-block-map-explicit-key
+    137:c-flow-sequence
+  yaml: |
     ? []: x
   tree: |
     +STR

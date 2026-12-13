@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 6.10. Comment Lines
   from: http://www.yaml.org/spec/1.2/spec.html#id2780544
-  tags: spec comment empty scalar whitespace
+  tags: comment empty scalar spec unit whitespace
+  what:
+    A comment and whitespace-only lines form an empty stream without an empty
+    document.
+  spec:
+    78:l-comment
+    202:l-document-prefix
   yaml: |2
       # Comment
     ␣␣␣

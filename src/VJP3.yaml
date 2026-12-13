@@ -1,7 +1,13 @@
 ---
 - name: Flow collections over many lines
-  from: '@ingydotnet'
-  tags: flow indent
+  from: ingydotnet
+  tags: flow indent unit
+  what:
+    A multiline flow mapping value cannot put its key, colon, value and closing
+    brace at insufficient indentation.
+  spec:
+    69:s-flow-line-prefix
+    81:s-separate-lines
   fail: true
   yaml: |
     k: {
@@ -16,7 +22,13 @@
        =VAL :k
        +MAP {}
 
-- yaml: |
+- what:
+    An indented multiline flow mapping can place its plain key, colon and value
+    on separate lines.
+  spec:
+    69:s-flow-line-prefix
+    145:ns-flow-map-yaml-key-entry
+  yaml: |
     k: {
      k
      :

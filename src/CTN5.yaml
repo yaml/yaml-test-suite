@@ -1,7 +1,13 @@
 ---
 - name: Flow sequence with invalid extra comma
-  from: '@perlpunk'
-  tags: error flow sequence
+  from: perlpunk
+  tags: error flow sequence unit
+  what:
+    Two successive trailing commas cannot introduce a missing flow sequence
+    entry.
+  spec:
+    138:ns-s-flow-seq-entries
+    7:c-collect-entry
   fail: true
   yaml: |
     ---

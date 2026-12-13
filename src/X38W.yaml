@@ -1,7 +1,14 @@
 ---
 - name: Aliases in Flow Objects
   from: NimYAML tests
-  tags: alias complex-key flow
+  tags: alias complex-key flow unit
+  what:
+    An anchored flow sequence can be a mapping key, and aliases can reference
+    both that key and nodes within it.
+  spec:
+    104:c-ns-alias-node
+    101:c-ns-anchor-property
+    144:ns-flow-map-implicit-entry
   yaml: |
     { &a [a, &b b]: *b, *a : [c, *b, d]}
   tree: |

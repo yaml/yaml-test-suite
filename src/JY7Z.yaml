@@ -1,7 +1,13 @@
 ---
 - name: Trailing content that looks like a mapping
-  from: '@perlpunk'
-  tags: error mapping double
+  from: perlpunk
+  tags: double error mapping unit
+  what:
+    A complete quoted block mapping value cannot be followed by plain text
+    resembling another pair on the same line.
+  spec:
+    194:c-l-block-map-implicit-value
+    77:s-b-comment
   fail: true
   yaml: |
     key1: "quoted1"

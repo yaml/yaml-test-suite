@@ -1,7 +1,14 @@
 ---
 - name: Allowed characters in alias
-  from: '@perlpunk'
-  tags: alias 1.3-err
+  from: perlpunk
+  tags: 1.3-err alias unit
+  what:
+    Indicator and punctuation characters permitted in an anchor name are
+    preserved in the matching alias.
+  spec:
+    102:ns-anchor-char
+    103:ns-anchor-name
+    104:c-ns-alias-node
   yaml: |
     a: &:@*!$"<foo>: scalar a
     b: *:@*!$"<foo>:

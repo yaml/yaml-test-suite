@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 7.10. Plain Characters
   from: http://www.yaml.org/spec/1.2/spec.html#id2789510
-  tags: spec flow sequence scalar
+  tags: flow scalar sequence spec unit
+  what:
+    Plain scalar character rules depend on flow context, with colons in URLs and
+    hashes without separation retained as content.
+  spec:
+    126:ns-plain-first
+    129:ns-plain-safe-in
+    130:ns-plain-char
   yaml: |
     # Outside flow collection:
     - ::vector

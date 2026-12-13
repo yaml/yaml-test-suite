@@ -1,7 +1,13 @@
 ---
 - name: Invalid sequene item on same line as previous item
-  from: '@perlpunk'
-  tags: error flow mapping sequence
+  from: perlpunk
+  tags: error flow mapping sequence unit
+  what:
+    A new block sequence indicator cannot immediately follow a completed flow
+    mapping item on the same line.
+  spec:
+    184:c-l-block-seq-entry
+    185:s-l+block-indented
   fail: true
   yaml: |
     ---

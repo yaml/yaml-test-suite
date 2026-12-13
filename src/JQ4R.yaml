@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 8.14. Block Sequence
   from: http://www.yaml.org/spec/1.2/spec.html#id2797596
-  tags: mapping spec sequence
+  tags: mapping sequence spec unit
+  what:
+    A single block sequence can have a plain scalar entry and a compact mapping
+    entry.
+  spec:
+    183:l+block-sequence
+    195:ns-l-compact-mapping
   yaml: |
     block sequence:
       - one

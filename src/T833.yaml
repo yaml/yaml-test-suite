@@ -1,7 +1,12 @@
 ---
 - name: Flow mapping missing a separating comma
-  from: '@perlpunk'
-  tags: error flow mapping
+  from: perlpunk
+  tags: error flow mapping unit
+  what:
+    A line break alone cannot separate two pairs in a flow mapping.
+  spec:
+    141:ns-s-flow-map-entries
+    7:c-collect-entry
   fail: true
   yaml: |
     ---

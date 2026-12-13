@@ -1,7 +1,12 @@
 ---
 - name: Spec Example 5.5. Comment Indicator
   from: http://www.yaml.org/spec/1.2/spec.html#id2773032
-  tags: spec comment empty
+  tags: comment empty spec unit
+  what:
+    A stream containing only a comment produces no document.
+  spec:
+    12:c-comment
+    78:l-comment
   yaml: |
     # Comment only.
   tree: |

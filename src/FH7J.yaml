@@ -1,7 +1,13 @@
 ---
 - name: Tags on Empty Scalars
   from: NimYAML tests
-  tags: tag scalar
+  tags: scalar tag unit
+  what:
+    Empty block sequence entries and empty mapping keys or values can carry
+    explicit tags.
+  spec:
+    97:c-ns-tag-property
+    105:e-scalar
   yaml: |
     - !!str
     -

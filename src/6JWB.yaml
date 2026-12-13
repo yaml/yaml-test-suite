@@ -1,7 +1,13 @@
 ---
 - name: Tags for Block Objects
   from: NimYAML tests
-  tags: mapping sequence tag
+  tags: mapping sequence tag unit
+  what:
+    Tags on nested block collections apply to the collections, while scalar tags
+    apply to their entries.
+  spec:
+    200:s-l+block-collection
+    99:c-ns-shorthand-tag
   yaml: |
     foo: !!seq
       - !!str a

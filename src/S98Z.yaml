@@ -1,7 +1,14 @@
 ---
 - name: Block scalar with more spaces than first content line
-  from: '@perlpunk'
-  tags: error folded comment scalar whitespace
+  from: perlpunk
+  tags: comment error folded scalar unit whitespace
+  what:
+    Over-indented leading blank lines cannot precede the less-indented hash line
+    in this folded scalar.
+  spec:
+    163:c-indentation-indicator
+    182:l-folded-content
+    169:l-trail-comments
   fail: true
   yaml: |
     empty block scalar: >

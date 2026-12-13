@@ -1,7 +1,14 @@
 ---
 - name: Whitespace After Scalars in Flow
   from: NimYAML tests
-  tags: flow scalar whitespace
+  tags: flow scalar unit whitespace
+  what:
+    Separation after scalars and within empty flow collections does not become
+    scalar content.
+  spec:
+    80:s-separate
+    138:ns-s-flow-seq-entries
+    141:ns-s-flow-map-entries
   yaml: |
     - [a, b , c ]
     - { "a"  : b

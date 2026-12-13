@@ -1,7 +1,13 @@
 ---
 - name: Sequence on same Line as Mapping Key
-  from: '@perlpunk'
-  tags: error sequence mapping
+  from: perlpunk
+  tags: error mapping sequence unit
+  what:
+    An implicit block mapping value cannot begin an inline block sequence
+    directly after its colon.
+  spec:
+    194:c-l-block-map-implicit-value
+    196:s-l+block-node
   fail: true
   yaml: |
     key: - a

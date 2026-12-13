@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 8.21. Block Scalar Nodes
   from: http://www.yaml.org/spec/1.2/spec.html#id2799693
-  tags: indent spec literal folded tag local-tag 1.3-err
+  tags: 1.3-err folded indent literal local-tag spec tag unit
+  what:
+    Explicit indentation works in both literal and folded scalar values, and the
+    folded value can have a tag on the preceding line.
+  spec:
+    199:s-l+block-scalar
+    163:c-indentation-indicator
   yaml: |
     literal: |2
       value

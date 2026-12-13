@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 6.3. Separation Spaces
   from: http://www.yaml.org/spec/1.2/spec.html#id2778394
-  tags: spec libyaml-err sequence whitespace upto-1.2
+  tags: libyaml-err sequence spec unit upto-1.2 whitespace
+  what:
+    Tabs after mapping and sequence indicators can separate tokens when spaces
+    supply the block indentation.
+  spec:
+    66:s-separate-in-line
+    184:c-l-block-seq-entry
   yaml: |
     - foo:—» bar
     - - baz

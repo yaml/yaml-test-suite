@@ -1,7 +1,12 @@
 ---
 - name: Simple Mapping Indent
   from: https://github.com/ingydotnet/yaml-pegex-pm/blob/master/test/indent.tml
-  tags: simple mapping indent
+  tags: indent mapping simple unit
+  what:
+    A more-indented mapping becomes the preceding key's value.
+  spec:
+    187:l+block-mapping
+    194:c-l-block-map-implicit-value
   yaml: |
     foo:
       bar: baz

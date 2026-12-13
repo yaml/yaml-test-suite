@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 5.4. Flow Collection Indicators
   from: http://www.yaml.org/spec/1.2/spec.html#id2772813
-  tags: spec flow sequence mapping
+  tags: flow mapping sequence spec unit
+  what:
+    Bracketed and braced values preserve their collection type, and the flow
+    sequence allows a trailing comma.
+  spec:
+    137:c-flow-sequence
+    140:c-flow-mapping
+    138:ns-s-flow-seq-entries
   yaml: |
     sequence: [ one, two, ]
     mapping: { sky: blue, sea: green }

@@ -1,7 +1,15 @@
 ---
 - name: Spec Example 7.24. Flow Nodes
   from: http://www.yaml.org/spec/1.2/spec.html#id2793490
-  tags: spec tag alias
+  tags: alias spec tag
+  what:
+    A block sequence can contain tagged and untagged flow scalars, an anchored
+    node, an alias and a tagged empty scalar.
+  spec:
+    161:ns-flow-node
+    158:ns-flow-content
+    104:c-ns-alias-node
+    105:e-scalar
   yaml: |
     - !!str "a"
     - 'b'

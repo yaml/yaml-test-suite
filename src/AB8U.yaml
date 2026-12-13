@@ -1,7 +1,13 @@
 ---
 - name: Sequence entry that looks like two with wrong indentation
-  from: '@perlpunk'
-  tags: scalar sequence
+  from: perlpunk
+  tags: scalar sequence unit
+  what:
+    A dash on a more-indented continuation line is part of the preceding plain
+    sequence entry.
+  spec:
+    184:c-l-block-seq-entry
+    135:ns-plain-multi-line
   yaml: |
     - single multiline
      - sequence entry

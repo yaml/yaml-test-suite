@@ -1,7 +1,14 @@
 ---
 - name: Allowed characters in quoted mapping key
-  from: '@perlpunk'
-  tags: mapping single double
+  from: perlpunk
+  tags: double mapping single unit
+  what:
+    Quoted implicit keys can contain indicator characters, with escape
+    processing applied only to the double-quoted key.
+  spec:
+    155:c-s-implicit-json-key
+    62:c-ns-esc-char
+    118:nb-single-char
   yaml: |
     "foo\nbar:baz\tx \\$%^&*()x": 23
     'x\ny:z\tx $%^&*()x': 24

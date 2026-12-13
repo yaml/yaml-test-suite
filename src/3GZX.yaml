@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 7.1. Alias Nodes
   from: http://www.yaml.org/spec/1.2/spec.html#id2786448
-  tags: mapping spec alias
+  tags: alias mapping spec unit
+  what:
+    An anchor name can be reused, and each alias refers to the most recent
+    preceding anchor with that name.
+  spec:
+    101:c-ns-anchor-property
+    104:c-ns-alias-node
   yaml: |
     First occurrence: &anchor Foo
     Second occurrence: *anchor

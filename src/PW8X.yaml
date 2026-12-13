@@ -1,7 +1,13 @@
 ---
 - name: Anchors on Empty Scalars
   from: NimYAML tests
-  tags: anchor explicit-key
+  tags: anchor explicit-key unit
+  what:
+    Empty block sequence entries, explicit keys and implicit mapping keys or
+    values can carry anchors.
+  spec:
+    101:c-ns-anchor-property
+    105:e-scalar
   yaml: |
     - &a
     - a

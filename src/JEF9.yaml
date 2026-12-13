@@ -1,7 +1,13 @@
 ---
 - name: Trailing whitespace in streams
-  from: '@ingydotnet'
-  tags: literal
+  from: ingydotnet
+  tags: literal unit
+  what:
+    Keep chomping preserves additional empty physical lines in an otherwise
+    empty literal sequence item.
+  spec:
+    168:l-keep-empty
+    173:l-literal-content
   yaml: |
     - |+
     ↵
@@ -24,7 +30,13 @@
     ↵
     ...
 
-- yaml: |
+- what:
+    Keep chomping retains the whitespace-only final line of an empty literal
+    scalar according to its content indentation.
+  spec:
+    168:l-keep-empty
+    173:l-literal-content
+  yaml: |
     - |+
     ␣␣␣
   tree: |
@@ -44,7 +56,13 @@
 
     ...
 
-- yaml: |
+- what:
+    An empty keep-chomped literal scalar can end in spaces with no final
+    newline.
+  spec:
+    168:l-keep-empty
+    165:b-chomped-last
+  yaml: |
     - |+
     ␣␣␣∎
   dump: |

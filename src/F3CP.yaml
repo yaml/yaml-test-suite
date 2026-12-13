@@ -1,7 +1,13 @@
 ---
 - name: Nested flow collections on one line
-  from: '@perlpunk'
-  tags: flow mapping sequence
+  from: perlpunk
+  tags: flow mapping sequence unit
+  what:
+    Flow mappings and sequences can nest on one line with matching collection
+    delimiters.
+  spec:
+    140:c-flow-mapping
+    137:c-flow-sequence
   yaml: |
     ---
     { a: [b, c, { d: [e, f] } ] }

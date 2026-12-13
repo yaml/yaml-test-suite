@@ -2,6 +2,14 @@
 - name: Non-Specific Tags on Scalars
   from: NimYAML tests
   tags: folded scalar
+  what:
+    Plain, quoted and folded scalar entries emit their respective styles and
+    content without explicit tag properties.
+  spec:
+    131:ns-plain
+    109:c-double-quoted
+    120:c-single-quoted
+    174:c-l+folded
   yaml: |
     - plain
     - "double quoted"

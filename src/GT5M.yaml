@@ -1,7 +1,13 @@
 ---
 - name: Node anchor in sequence
-  from: '@perlpunk'
-  tags: anchor error sequence
+  from: perlpunk
+  tags: anchor error sequence unit
+  what:
+    An unindented standalone anchor between block sequence entries cannot attach
+    to the following entry.
+  spec:
+    184:c-l-block-seq-entry
+    101:c-ns-anchor-property
   fail: true
   yaml: |
     - item1

@@ -1,7 +1,13 @@
 ---
 - name: Anchors With Colon in Name
   from: Mailing List Discussion
-  tags: alias edge mapping 1.3-err
+  tags: 1.3-err alias edge mapping unit
+  what:
+    A trailing colon can belong to an anchor name and is retained in the
+    matching alias.
+  spec:
+    102:ns-anchor-char
+    104:c-ns-alias-node
   yaml: |
     &a: key: &a value
     foo:

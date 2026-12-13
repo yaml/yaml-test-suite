@@ -1,7 +1,13 @@
 ---
 - name: Zero indented block scalar with line that looks like a comment
-  from: '@perlpunk'
-  tags: comment folded scalar
+  from: perlpunk
+  tags: comment folded scalar unit
+  what:
+    A hash on a content line in a zero-indented root folded scalar is scalar
+    text.
+  spec:
+    182:l-folded-content
+    174:c-l+folded
   yaml: |
     --- >
     line1

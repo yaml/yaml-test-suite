@@ -1,7 +1,14 @@
 ---
 - name: Mapping, key and flow sequence item anchors
-  from: '@perlpunk'
-  tags: anchor complex-key flow mapping sequence
+  from: perlpunk
+  tags: anchor complex-key flow mapping sequence unit
+  what:
+    The mapping, its flow sequence key and an item in that key can each have a
+    distinct anchor.
+  spec:
+    101:c-ns-anchor-property
+    137:c-flow-sequence
+    193:ns-s-block-map-implicit-key
   yaml: |
     ---
     &mapping

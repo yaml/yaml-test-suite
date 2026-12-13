@@ -1,7 +1,13 @@
 ---
 - name: Multiline plain scalar with empty line
-  from: '@perlpunk'
-  tags: mapping scalar
+  from: perlpunk
+  tags: mapping scalar unit
+  what:
+    An empty line in a multiline plain mapping value contributes a line feed
+    while other continuation breaks fold to spaces.
+  spec:
+    135:ns-plain-multi-line
+    73:b-l-folded
   yaml: |
     ---
     plain: a

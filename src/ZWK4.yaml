@@ -1,7 +1,14 @@
 ---
 - name: Key with anchor after missing explicit mapping value
-  from: '@perlpunk'
-  tags: anchor explicit-key mapping
+  from: perlpunk
+  tags: anchor explicit-key mapping unit
+  what:
+    An anchored implicit key after an explicit key with no value starts the next
+    mapping entry.
+  spec:
+    189:c-l-block-map-explicit-entry
+    106:e-node
+    101:c-ns-anchor-property
   yaml: |
     ---
     a: 1

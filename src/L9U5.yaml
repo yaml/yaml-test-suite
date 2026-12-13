@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 7.11. Plain Implicit Keys
   from: http://www.yaml.org/spec/1.2/spec.html#id2789794
-  tags: spec flow mapping
+  tags: flow mapping spec unit
+  what:
+    Plain scalars can serve as implicit block keys and as implicit compact flow
+    pair keys.
+  spec:
+    154:ns-s-implicit-yaml-key
+    152:ns-flow-pair-yaml-key-entry
   yaml: |
     implicit block key : [
       implicit flow key : value,

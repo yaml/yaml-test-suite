@@ -1,7 +1,13 @@
 ---
 - name: Invalid block mapping key on same line as previous key
-  from: '@perlpunk'
-  tags: error flow mapping
+  from: perlpunk
+  tags: error flow mapping unit
+  what:
+    A second block mapping key cannot follow a completed flow value on the same
+    line.
+  spec:
+    194:c-l-block-map-implicit-value
+    77:s-b-comment
   fail: true
   yaml: |
     ---

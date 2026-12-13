@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 2.25. Unordered Sets
   from: http://www.yaml.org/spec/1.2/spec.html#id2761758
-  tags: spec mapping unknown-tag explicit-key
+  tags: explicit-key mapping spec unit unknown-tag
+  what:
+    A set-tagged mapping can represent its members as explicit keys with empty
+    values.
+  spec:
+    99:c-ns-shorthand-tag
+    189:c-l-block-map-explicit-entry
+    106:e-node
   yaml: |
     # Sets are represented as a
     # Mapping where each key is

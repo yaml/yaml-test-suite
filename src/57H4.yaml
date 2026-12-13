@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 8.22. Block Collection Nodes
   from: http://www.yaml.org/spec/1.2/spec.html#id2800008
-  tags: sequence mapping tag
+  tags: mapping sequence tag unit
+  what:
+    Explicit collection tags apply to block mappings and sequences, including a
+    sequence aligned with its mapping key.
+  spec:
+    200:s-l+block-collection
+    99:c-ns-shorthand-tag
+    201:seq-spaces
   yaml: |
     sequence: !!seq
     - entry

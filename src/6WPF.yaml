@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 6.8. Flow Folding [1.3]
   from: TL85, modified for YAML 1.3
-  tags: double spec whitespace scalar 1.3-mod
+  tags: 1.3-mod double scalar spec unit whitespace
+  what:
+    Double-quoted flow folding discards line-prefix whitespace and preserves
+    breaks contributed by blank lines.
+  spec:
+    74:s-flow-folded
+    71:b-l-trimmed
   yaml: |
     ---
     "

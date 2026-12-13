@@ -1,7 +1,13 @@
 ---
 - name: Question marks in scalars
-  from: '@perlpunk'
-  tags: flow scalar
+  from: perlpunk
+  tags: flow scalar unit
+  what:
+    Question marks inside or at the end of plain scalars remain content in both
+    block and flow contexts.
+  spec:
+    130:ns-plain-char
+    129:ns-plain-safe-in
   yaml: |
     - a?string
     - another ? string

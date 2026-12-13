@@ -1,7 +1,13 @@
 ---
 - name: Scalars in flow start with syntax char
-  from: '@ingydotnet'
-  tags: flow scalar
+  from: ingydotnet
+  tags: flow scalar unit
+  what:
+    A colon followed immediately by ordinary text can start a plain scalar in a
+    flow sequence.
+  spec:
+    126:ns-plain-first
+    129:ns-plain-safe-in
   yaml: |
     [:x]
   tree: |
@@ -19,7 +25,13 @@
   dump: |
     - :x
 
-- yaml: |
+- what:
+    A question mark followed immediately by ordinary text can start a plain
+    scalar in a flow sequence.
+  spec:
+    126:ns-plain-first
+    129:ns-plain-safe-in
+  yaml: |
     [?x]
   tree: |
     +STR

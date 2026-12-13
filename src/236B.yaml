@@ -1,7 +1,13 @@
 ---
 - name: Invalid value after mapping
-  from: '@perlpunk'
-  tags: error mapping
+  from: perlpunk
+  tags: error mapping unit
+  what:
+    An unindented scalar cannot follow the indented plain value of a block
+    mapping.
+  spec:
+    194:c-l-block-map-implicit-value
+    135:ns-plain-multi-line
   fail: true
   yaml: |
     foo:

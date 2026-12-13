@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 8.20. Block Node Types
   from: http://www.yaml.org/spec/1.2/spec.html#id2799426
-  tags: comment double spec folded tag
+  tags: comment double folded spec tag
+  what:
+    A block sequence accepts a quoted scalar, a folded scalar and a tagged
+    mapping as entries.
+  spec:
+    197:s-l+flow-in-block
+    198:s-l+block-in-block
   yaml: |
     -
       "flow in block"

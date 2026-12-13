@@ -1,7 +1,12 @@
 ---
 - name: Empty Lines Between Mapping Elements
   from: NimYAML tests
-  tags: whitespace mapping
+  tags: mapping unit whitespace
+  what:
+    Two blank lines between mapping pairs do not terminate the mapping.
+  spec:
+    78:l-comment
+    187:l+block-mapping
   yaml: |
     one: 2
 

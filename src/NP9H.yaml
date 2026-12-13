@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 7.5. Double Quoted Line Breaks
   from: http://www.yaml.org/spec/1.2/spec.html#id2787745
-  tags: double spec scalar whitespace upto-1.2
+  tags: double scalar spec unit upto-1.2 whitespace
+  what:
+    In double quotes, a regular break folds, a blank line contributes a line
+    feed and a backslash can suppress a physical break.
+  spec:
+    113:s-double-break
+    112:s-double-escaped
+    74:s-flow-folded
   yaml: |
     "folded␣
     to a space,»

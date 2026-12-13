@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 8.19. Compact Block Mappings
   from: http://www.yaml.org/spec/1.2/spec.html#id2799091
-  tags: complex-key explicit-key spec mapping
+  tags: complex-key explicit-key mapping spec unit
+  what:
+    A compact block mapping can start with an implicit pair or an explicit key
+    whose node is another compact mapping.
+  spec:
+    195:ns-l-compact-mapping
+    189:c-l-block-map-explicit-entry
   yaml: |
     - sun: yellow
     - ? earth: blue

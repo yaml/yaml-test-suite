@@ -1,7 +1,12 @@
 ---
 - name: Multiline plain flow mapping key without value
-  from: '@perlpunk'
-  tags: flow mapping
+  from: perlpunk
+  tags: flow mapping unit
+  what:
+    A plain flow mapping key with no value can span multiple physical lines.
+  spec:
+    145:ns-flow-map-yaml-key-entry
+    135:ns-plain-multi-line
   yaml: |
     ---
     - { single line, a: b}

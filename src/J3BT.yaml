@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 5.12. Tabs and Spaces
   from: http://www.yaml.org/spec/1.2/spec.html#id2775350
-  tags: spec whitespace upto-1.2
+  tags: spec unit upto-1.2 whitespace
+  what:
+    Tabs can be double-quoted content, separation before a block scalar header
+    or literal content after indentation.
+  spec:
+    32:s-tab
+    66:s-separate-in-line
+    68:s-block-line-prefix
   yaml: |
     # Tabs and spaces
     quoted: "Quoted ———»"

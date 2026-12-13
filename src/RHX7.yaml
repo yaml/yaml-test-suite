@@ -1,7 +1,13 @@
 ---
 - name: YAML directive without document end marker
-  from: '@perlpunk'
-  tags: directive error
+  from: perlpunk
+  tags: directive error unit
+  what:
+    An explicit mapping document needs an end marker before the next YAML
+    version directive.
+  spec:
+    205:l-document-suffix
+    209:l-directive-document
   fail: true
   yaml: |
     ---

@@ -1,7 +1,13 @@
 ---
 - name: Multiline double quoted flow mapping key
-  from: '@perlpunk'
-  tags: double flow mapping
+  from: perlpunk
+  tags: double flow mapping unit
+  what:
+    A double-quoted flow mapping key can span physical lines when it has an
+    explicit value.
+  spec:
+    148:c-ns-flow-map-json-key-entry
+    116:nb-double-multi-line
   yaml: |
     ---
     - { "single line": value}

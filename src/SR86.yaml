@@ -1,7 +1,12 @@
 ---
 - name: Anchor plus Alias
-  from: '@perlpunk'
-  tags: alias error
+  from: perlpunk
+  tags: alias error unit
+  what:
+    An alias used as a mapping value cannot carry its own anchor.
+  spec:
+    104:c-ns-alias-node
+    161:ns-flow-node
   fail: true
   yaml: |
     key1: &a value

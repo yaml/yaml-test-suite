@@ -1,7 +1,12 @@
 ---
 - name: Tags in Explicit Mapping
   from: NimYAML tests
-  tags: explicit-key tag mapping
+  tags: explicit-key mapping tag unit
+  what:
+    Explicit block mapping keys and values can carry independent tags.
+  spec:
+    189:c-l-block-map-explicit-entry
+    97:c-ns-tag-property
   yaml: |
     ? !!str a
     : !!int 47

@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 7.23. Flow Content
   from: http://www.yaml.org/spec/1.2/spec.html#id2793163
-  tags: spec flow sequence mapping
+  tags: flow mapping sequence spec
+  what:
+    Flow mappings, flow sequences, quoted scalars and plain scalars can all be
+    block sequence entries.
+  spec:
+    158:ns-flow-content
+    157:c-flow-json-content
+    156:ns-flow-yaml-content
   yaml: |
     - [ a, b ]
     - { a: b }

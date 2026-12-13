@@ -1,7 +1,13 @@
 ---
 - name: Multiline plain value with tabs on empty lines
-  from: '@perlpunk'
-  tags: scalar whitespace
+  from: perlpunk
+  tags: scalar unit whitespace
+  what:
+    A tab-only continuation after the required indentation acts as an empty line
+    within a multiline plain value.
+  spec:
+    70:l-empty
+    134:s-ns-plain-next-line
   yaml: |
     key:
       value

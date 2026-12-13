@@ -1,7 +1,13 @@
 ---
 - name: Flow Mapping Separate Values
   from: http://www.yaml.org/spec/1.2/spec.html#id2791704
-  tags: flow mapping
+  tags: flow mapping unit
+  what:
+    A plain flow mapping key can have a separated value or an omitted value, and
+    colons within a plain URL stay in the key.
+  spec:
+    145:ns-flow-map-yaml-key-entry
+    147:c-ns-flow-map-separate-value
   yaml: |
     {
     unquoted : "separate",

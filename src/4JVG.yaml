@@ -1,7 +1,13 @@
 ---
 - name: Scalar value with two anchors
-  from: '@perlpunk'
-  tags: anchor error mapping
+  from: perlpunk
+  tags: anchor error mapping unit
+  what:
+    One anchor can apply to a mapping and another to its key, but two anchor
+    properties cannot apply to the same scalar value.
+  spec:
+    96:c-ns-properties
+    101:c-ns-anchor-property
   fail: true
   yaml: |
     top1: &node1

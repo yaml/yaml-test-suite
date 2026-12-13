@@ -1,7 +1,14 @@
 ---
 - name: Nested flow collections
-  from: '@perlpunk'
-  tags: flow mapping sequence
+  from: perlpunk
+  tags: flow mapping sequence unit
+  what:
+    Flow sequences and mappings can nest across lines with separate closing
+    delimiters.
+  spec:
+    140:c-flow-mapping
+    137:c-flow-sequence
+    81:s-separate-lines
   yaml: |
     ---
     {

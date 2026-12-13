@@ -1,7 +1,14 @@
 ---
 - name: Nested flow mapping sequence and mappings
-  from: '@perlpunk'
-  tags: flow mapping sequence
+  from: perlpunk
+  tags: flow mapping sequence unit
+  what:
+    A flow sequence value can contain a nested mapping without consuming
+    subsequent entries of the outer mapping.
+  spec:
+    140:c-flow-mapping
+    137:c-flow-sequence
+    141:ns-s-flow-map-entries
   yaml: |
     ---
     { top1: [item1, {key2: value2}, item3], top2: value2 }

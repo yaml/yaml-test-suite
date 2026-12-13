@@ -1,7 +1,13 @@
 ---
 - name: Multiline single quoted implicit keys
-  from: '@perlpunk'
-  tags: error single mapping
+  from: perlpunk
+  tags: error mapping single unit
+  what:
+    A backslash and letter n can appear literally in a single-quoted implicit
+    key, but a physical line break cannot.
+  spec:
+    154:ns-s-implicit-yaml-key
+    122:nb-single-one-line
   fail: true
   yaml: |
     'a\nb': 1

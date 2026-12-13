@@ -1,7 +1,13 @@
 ---
 - name: Bad indentation in mapping
-  from: '@perlpunk'
-  tags: error mapping indent double
+  from: perlpunk
+  tags: double error indent mapping unit
+  what:
+    The second key in a nested mapping cannot be indented less than the first
+    key while remaining below the parent.
+  spec:
+    63:s-indent
+    187:l+block-mapping
   fail: true
   yaml: |
     map:

@@ -1,7 +1,13 @@
 ---
 - name: Comment and document-end marker
-  from: '@perlpunk'
-  tags: comment footer
+  from: perlpunk
+  tags: comment footer unit
+  what:
+    A comment followed by a standalone document end marker emits no document.
+  spec:
+    78:l-comment
+    205:l-document-suffix
+    211:l-yaml-stream
   yaml: |
     # comment
     ...

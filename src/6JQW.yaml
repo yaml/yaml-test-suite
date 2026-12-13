@@ -1,7 +1,12 @@
 ---
 - name: Spec Example 2.13. In literals, newlines are preserved
   from: http://www.yaml.org/spec/1.2/spec.html#id2759963
-  tags: spec scalar literal comment
+  tags: comment literal scalar spec unit
+  what:
+    Literal block scalars preserve content line breaks and backslashes.
+  spec:
+    170:c-l+literal
+    173:l-literal-content
   yaml: |
     # ASCII Art
     --- |

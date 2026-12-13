@@ -1,7 +1,11 @@
 ---
 - name: Double quoted string without closing quote
-  from: '@perlpunk'
-  tags: error double
+  from: perlpunk
+  tags: double error unit
+  what:
+    End of input before the closing double quote is a syntax error.
+  spec:
+    109:c-double-quoted
   fail: true
   yaml: |
     ---

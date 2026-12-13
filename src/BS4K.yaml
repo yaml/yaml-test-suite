@@ -1,7 +1,13 @@
 ---
 - name: Comment between plain scalar lines
-  from: https://gist.github.com/anonymous/269f16d582fdd30a7dcf8c9249c5da7f via @ingydotnet
-  tags: error scalar
+  from: https://gist.github.com/anonymous/269f16d582fdd30a7dcf8c9249c5da7f via ingydotnet
+  tags: error scalar unit
+  what:
+    A comment after the first scalar line prevents the next line from continuing
+    the plain scalar.
+  spec:
+    135:ns-plain-multi-line
+    77:s-b-comment
   fail: true
   yaml: |
     word1  # comment

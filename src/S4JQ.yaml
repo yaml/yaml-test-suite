@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 6.28. Non-Specific Tags
   from: http://www.yaml.org/spec/1.2/spec.html#id2785512
-  tags: spec tag
+  tags: spec tag unit
+  what:
+    Quoted, plain and explicitly non-specific-tagged forms of the same digits
+    produce distinct style and tag events.
+  spec:
+    100:c-non-specific-tag
+    158:ns-flow-content
   yaml: |
     # Assuming conventional resolution:
     - "12"

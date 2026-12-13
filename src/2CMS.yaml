@@ -1,7 +1,13 @@
 ---
 - name: Invalid mapping in plain multiline
-  from: '@perlpunk'
-  tags: error mapping
+  from: perlpunk
+  tags: error mapping unit
+  what:
+    A colon followed by a space cannot turn a continuation of a root plain
+    scalar into a mapping entry.
+  spec:
+    135:ns-plain-multi-line
+    130:ns-plain-char
   fail: true
   yaml: |
     this

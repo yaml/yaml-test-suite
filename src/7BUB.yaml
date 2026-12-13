@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 2.10. Node for “Sammy Sosa” appears twice in this document
   from: http://www.yaml.org/spec/1.2/spec.html#id2760658
-  tags: mapping sequence spec alias
+  tags: alias mapping sequence spec unit
+  what:
+    An alias in one sequence can refer to a scalar anchored in a different
+    sequence in the same document.
+  spec:
+    101:c-ns-anchor-property
+    104:c-ns-alias-node
   yaml: |
     ---
     hr:

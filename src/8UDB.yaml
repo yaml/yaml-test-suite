@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 7.14. Flow Sequence Entries
   from: http://www.yaml.org/spec/1.2/spec.html#id2790726
-  tags: spec flow sequence
+  tags: flow sequence spec
+  what:
+    A flow sequence can mix multiline scalars, a nested sequence and a compact
+    mapping entry.
+  spec:
+    139:ns-flow-seq-entry
+    150:ns-flow-pair
+    161:ns-flow-node
   yaml: |
     [
     "double

@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 6.6. Line Folding
   from: http://www.yaml.org/spec/1.2/spec.html#id2779289
-  tags: folded spec whitespace scalar 1.3-err
+  tags: 1.3-err folded scalar spec unit whitespace
+  what:
+    Folded block scalars trim runs of empty lines differently from adjacent
+    nonempty lines, whose break becomes a space.
+  spec:
+    71:b-l-trimmed
+    72:b-as-space
+    182:l-folded-content
   yaml: |
     >-
       trimmed

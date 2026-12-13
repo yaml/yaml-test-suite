@@ -1,7 +1,13 @@
 ---
 - name: Plain URL in flow mapping
   from: https://github.com/yaml/libyaml/pull/28
-  tags: flow scalar
+  tags: flow scalar unit
+  what:
+    A URL's colon is preserved inside a plain flow mapping value because it is
+    followed by a flow-safe character.
+  spec:
+    130:ns-plain-char
+    129:ns-plain-safe-in
   yaml: |
     - { url: http://example.org }
   tree: |

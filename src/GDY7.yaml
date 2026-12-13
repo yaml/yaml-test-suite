@@ -1,7 +1,14 @@
 ---
 - name: Comment that looks like a mapping key
-  from: '@perlpunk'
-  tags: comment error mapping
+  from: perlpunk
+  tags: comment error mapping unit
+  what:
+    A colon within a comment cannot complete an otherwise invalid plain block
+    key.
+  spec:
+    130:ns-plain-char
+    77:s-b-comment
+    192:ns-l-block-map-implicit-entry
   fail: true
   yaml: |
     key: value

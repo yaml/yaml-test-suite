@@ -1,7 +1,13 @@
 ---
 - name: Invalid mapping in plain single line value
-  from: https://gist.github.com/anonymous/0c8db51d151baf8113205ba3ce71d1b4 via @ingydotnet
-  tags: error mapping scalar
+  from: https://gist.github.com/anonymous/0c8db51d151baf8113205ba3ce71d1b4 via ingydotnet
+  tags: error mapping scalar unit
+  what:
+    A colon followed by a space inside a same-line plain mapping value cannot
+    start another block mapping.
+  spec:
+    130:ns-plain-char
+    194:c-l-block-map-implicit-value
   fail: true
   yaml: |
     a: b: c: d

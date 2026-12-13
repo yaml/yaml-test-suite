@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 8.17. Explicit Block Mapping Entries
   from: http://www.yaml.org/spec/1.2/spec.html#id2798425
-  tags: explicit-key spec mapping comment literal sequence
+  tags: comment explicit-key literal mapping sequence spec unit
+  what:
+    Explicit block entries allow an empty value and a literal block key paired
+    with a compact sequence value.
+  spec:
+    189:c-l-block-map-explicit-entry
+    186:ns-l-compact-sequence
   yaml: |
     ? explicit key # Empty value
     ? |

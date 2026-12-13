@@ -1,7 +1,12 @@
 ---
 - name: Wrong indendation in Sequence
-  from: '@perlpunk'
-  tags: error sequence indent
+  from: perlpunk
+  tags: error indent sequence unit
+  what:
+    Sibling entries in a block sequence require the same indentation.
+  spec:
+    183:l+block-sequence
+    63:s-indent
   fail: true
   yaml: |
     key:

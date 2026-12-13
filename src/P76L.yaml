@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 6.19. Secondary Tag Handle
   from: http://www.yaml.org/spec/1.2/spec.html#id2782940
-  tags: spec header tag unknown-tag
+  tags: header spec tag unit unknown-tag
+  what:
+    A tag directive can redefine the secondary handle so an apparent integer tag
+    expands to a custom tag.
+  spec:
+    91:c-secondary-tag-handle
+    88:ns-tag-directive
   yaml: |
     %TAG !! tag:example.com,2000:app/
     ---

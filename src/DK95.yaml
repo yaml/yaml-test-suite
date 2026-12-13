@@ -1,7 +1,13 @@
 ---
 - name: Tabs that look like indentation
-  from: '@ingydotnet'
-  tags: indent whitespace
+  from: ingydotnet
+  tags: indent unit whitespace
+  what:
+    A tab after the required space can separate a plain mapping value from its
+    line prefix.
+  spec:
+    69:s-flow-line-prefix
+    63:s-indent
   yaml: |
     foo:
      ———»bar
@@ -22,7 +28,13 @@
     ---
     foo: bar
 
-- fail: true
+- what:
+    A tab alone cannot supply the required indentation for a double-quoted
+    mapping value's continuation.
+  spec:
+    69:s-flow-line-prefix
+    63:s-indent
+  fail: true
   yaml: |
     foo: "bar
     ————»baz"
@@ -32,7 +44,13 @@
       +MAP
        =VAL :foo
 
-- yaml: |
+- what:
+    After enough spaces satisfy indentation, a tab is consumed from the
+    double-quoted continuation prefix.
+  spec:
+    69:s-flow-line-prefix
+    116:nb-double-multi-line
+  yaml: |
     foo: "bar
       ——»baz"
   tree: |
@@ -52,7 +70,12 @@
     ---
     foo: "bar baz"
 
-- yaml: |2
+- what:
+    A space and tab on a blank line can precede a root mapping.
+  spec:
+    78:l-comment
+    202:l-document-prefix
+  yaml: |2
      ———»
     foo: 1
   tree: |
@@ -72,7 +95,12 @@
     ---
     foo: 1
 
-- yaml: |
+- what:
+    A tab-only line can separate neighboring block mapping entries.
+  spec:
+    78:l-comment
+    187:l+block-mapping
+  yaml: |
     foo: 1
     ————»
     bar: 2
@@ -97,7 +125,13 @@
     foo: 1
     bar: 2
 
-- yaml: |
+- what:
+    A blank line containing both spaces and a tab can separate block mapping
+    entries.
+  spec:
+    78:l-comment
+    187:l+block-mapping
+  yaml: |
     foo: 1
      ———»
     bar: 2
@@ -122,7 +156,12 @@
     foo: 1
     bar: 2
 
-- fail: true
+- what:
+    A tab cannot extend indentation to align a nested mapping key.
+  spec:
+    63:s-indent
+    187:l+block-mapping
+  fail: true
   yaml: |
     foo:
       a: 1
@@ -136,7 +175,13 @@
         =VAL :a
         =VAL :1
 
-- yaml: |
+- what:
+    A tab-only blank line may appear between a version directive and its
+    document start.
+  spec:
+    78:l-comment
+    209:l-directive-document
+  yaml: |
     %YAML 1.2
     ————»
     ---
@@ -151,7 +196,14 @@
   emit: |
     --- null
 
-- yaml: |
+- what:
+    Double-quoted continuation prefixes consume mixed tabs and spaces, while
+    whitespace following content on the closing line stays in the scalar.
+  spec:
+    69:s-flow-line-prefix
+    115:s-double-next-line
+    110:nb-double-text
+  yaml: |
     foo: "bar
      ———» ——» baz ——» ——» "
   tree: |

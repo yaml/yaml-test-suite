@@ -1,7 +1,13 @@
 ---
 - name: Invalid document-start marker in doublequoted tring
-  from: '@perlpunk'
-  tags: header double error
+  from: perlpunk
+  tags: double error header unit
+  what:
+    A document start marker at column zero cannot occur on a double-quoted
+    continuation line.
+  spec:
+    206:c-forbidden
+    116:nb-double-multi-line
   fail: true
   yaml: |
     ---

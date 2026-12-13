@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 2.7. Two Documents in a Stream
   from: http://www.yaml.org/spec/1.2/spec.html#id2760493
-  tags: spec header
+  tags: header spec unit
+  what:
+    Two start markers introduce separate sequence documents even with a comment
+    between them.
+  spec:
+    211:l-yaml-stream
+    203:c-directives-end
   yaml: |
     # Ranking of 1998 home runs
     ---

@@ -1,7 +1,13 @@
 ---
 - name: Invalid document markers in flow style
   from: NimYAML tests
-  tags: flow edge header footer error
+  tags: edge error flow footer header unit
+  what:
+    Document markers at column zero are forbidden inside an unfinished flow
+    sequence.
+  spec:
+    206:c-forbidden
+    137:c-flow-sequence
   fail: true
   yaml: |
     [

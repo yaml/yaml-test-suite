@@ -1,7 +1,13 @@
 ---
 - name: Multiline Scalar at Top Level [1.3]
   from: 9YRD, modified for YAML 1.3
-  tags: scalar whitespace 1.3-mod
+  tags: 1.3-mod scalar unit whitespace
+  what:
+    After an explicit document start, a root plain scalar can fold continuation
+    lines with varied indentation.
+  spec:
+    208:l-explicit-document
+    135:ns-plain-multi-line
   yaml: |
     ---
     a

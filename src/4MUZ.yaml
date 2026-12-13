@@ -1,7 +1,13 @@
 ---
 - name: Flow mapping colon on line after key
-  from: '@ingydotnet'
-  tags: flow mapping
+  from: ingydotnet
+  tags: flow mapping unit
+  what:
+    The value indicator for a quoted flow mapping key can appear on the next
+    line before a quoted value.
+  spec:
+    148:c-ns-flow-map-json-key-entry
+    149:c-ns-flow-map-adjacent-value
   yaml: |
     {"foo"
     : "bar"}
@@ -21,7 +27,13 @@
   emit: |
     "foo": "bar"
 
-- yaml: |
+- what:
+    The value indicator for a quoted flow mapping key can appear on the next
+    line before a plain value.
+  spec:
+    148:c-ns-flow-map-json-key-entry
+    149:c-ns-flow-map-adjacent-value
+  yaml: |
     {"foo"
     : bar}
   tree: |
@@ -36,7 +48,13 @@
   emit: |
     "foo": bar
 
-- yaml: |
+- what:
+    A plain key can end before a line break that separates it from the flow
+    mapping value indicator.
+  spec:
+    145:ns-flow-map-yaml-key-entry
+    147:c-ns-flow-map-separate-value
+  yaml: |
     {foo
     : bar}
   tree: |

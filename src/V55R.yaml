@@ -1,7 +1,13 @@
 ---
 - name: Aliases in Block Sequence
   from: NimYAML tests
-  tags: alias sequence
+  tags: alias sequence unit
+  what:
+    Later block sequence entries can be aliases to distinct anchors on earlier
+    entries.
+  spec:
+    104:c-ns-alias-node
+    184:c-l-block-seq-entry
   yaml: |
     - &a a
     - &b b

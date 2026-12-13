@@ -1,7 +1,13 @@
 ---
 - name: Trailing tabs in double quoted
-  from: '@ingydotnet'
-  tags: double whitespace
+  from: ingydotnet
+  tags: double unit whitespace
+  what:
+    An escaped tab at the end of a double-quoted line survives folding before
+    the next line.
+  spec:
+    45:ns-esc-horizontal-tab
+    115:s-double-next-line
   yaml: |
     "1 trailing\t
         tab"
@@ -16,7 +22,13 @@
   dump: |
     "1 trailing\t tab"
 
-- yaml: |
+- what:
+    An escaped tab survives at the end of a double-quoted line while the
+    following literal spaces are trimmed.
+  spec:
+    45:ns-esc-horizontal-tab
+    115:s-double-next-line
+  yaml: |
     "2 trailing\t␣␣
         tab"
   tree: |
@@ -30,7 +42,13 @@
   dump: |
     "2 trailing\t tab"
 
-- yaml: |
+- what:
+    A backslash followed by a literal tab preserves a final tab before a folded
+    break.
+  spec:
+    45:ns-esc-horizontal-tab
+    115:s-double-next-line
+  yaml: |
     "3 trailing\————»
         tab"
   tree: |
@@ -44,7 +62,13 @@
   dump: |
     "3 trailing\t tab"
 
-- yaml: |
+- what:
+    A backslash followed by a literal tab preserves the tab while subsequent
+    trailing spaces are trimmed.
+  spec:
+    45:ns-esc-horizontal-tab
+    115:s-double-next-line
+  yaml: |
     "4 trailing\————»␣␣
         tab"
   tree: |
@@ -58,7 +82,13 @@
   dump: |
     "4 trailing\t tab"
 
-- yaml: |
+- what:
+    An unescaped trailing tab is consumed before folding a double-quoted line
+    break.
+  spec:
+    115:s-double-next-line
+    74:s-flow-folded
+  yaml: |
     "5 trailing—»
         tab"
   tree: |
@@ -72,7 +102,13 @@
   dump: |
     "5 trailing tab"
 
-- yaml: |
+- what:
+    An unescaped trailing tab and following spaces are consumed before folding a
+    double-quoted line break.
+  spec:
+    115:s-double-next-line
+    74:s-flow-folded
+  yaml: |
     "6 trailing—»␣␣
         tab"
   tree: |

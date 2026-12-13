@@ -1,7 +1,14 @@
 ---
 - name: Three dashes and content without space
-  from: '@perlpunk'
-  tags: scalar 1.3-err
+  from: perlpunk
+  tags: 1.3-err scalar unit
+  what:
+    Three initial dashes followed immediately by a word are scalar content under
+    YAML 1.2, including when more text follows on the next line.
+  spec:
+    203:c-directives-end
+    206:c-forbidden
+    135:ns-plain-multi-line
   yaml: |
     ---word1
     word2

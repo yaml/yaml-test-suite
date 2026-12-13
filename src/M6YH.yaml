@@ -1,7 +1,13 @@
 ---
 - name: Block sequence indentation
-  from: '@ingydotnet'
-  tags: indent
+  from: ingydotnet
+  tags: indent unit
+  what:
+    An indented block scalar, mapping or sequence can be nested after a block
+    sequence indicator.
+  spec:
+    185:s-l+block-indented
+    183:l+block-sequence
   yaml: |
     - |
      x

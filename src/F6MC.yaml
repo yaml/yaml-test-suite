@@ -1,7 +1,14 @@
 ---
 - name: More indented lines at the beginning of folded block scalars
-  from: '@perlpunk'
-  tags: folded indent
+  from: perlpunk
+  tags: folded indent unit
+  what:
+    With explicit indentation, leading more-indented folded content preserves
+    its break before a regular line, including after initial empty lines.
+  spec:
+    163:c-indentation-indicator
+    179:l-nb-spaced-lines
+    181:l-nb-diff-lines
   yaml: |
     ---
     a: >2

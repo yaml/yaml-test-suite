@@ -1,7 +1,14 @@
 ---
 - name: Empty keys in block and flow mapping
-  from: '@perlpunk'
-  tags: empty-key mapping
+  from: perlpunk
+  tags: empty-key mapping unit
+  what:
+    Block and flow mappings both permit an omitted key with either a present or
+    an omitted value.
+  spec:
+    193:ns-s-block-map-implicit-key
+    146:c-ns-flow-map-empty-key-entry
+    106:e-node
   yaml: |
     ---
     key: value

@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 6.22. Global Tag Prefix
   from: http://www.yaml.org/spec/1.2/spec.html#id2783726
-  tags: spec header tag unknown-tag
+  tags: header spec tag unit unknown-tag
+  what:
+    A named tag handle in a block sequence expands its suffix onto the global
+    prefix declared for the document.
+  spec:
+    95:ns-global-tag-prefix
+    88:ns-tag-directive
+    99:c-ns-shorthand-tag
   yaml: |
     %TAG !e! tag:example.com,2000:app/
     ---

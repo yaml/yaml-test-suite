@@ -1,7 +1,15 @@
 ---
 - name: Spec Example 2.27. Invoice
   from: http://www.yaml.org/spec/1.2/spec.html#id2761823
-  tags: spec tag literal mapping sequence alias unknown-tag
+  tags: alias literal mapping sequence spec tag unknown-tag
+  what:
+    An invoice combines a verbatim root tag, nested collections, literal address
+    content and an alias shared across branches of the mapping.
+  spec:
+    98:c-verbatim-tag
+    101:c-ns-anchor-property
+    104:c-ns-alias-node
+    170:c-l+literal
   yaml: |
     --- !<tag:clarkevans.com,2002:invoice>
     invoice: 34843

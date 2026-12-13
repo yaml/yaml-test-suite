@@ -1,7 +1,13 @@
 ---
 - name: Node Anchor and Tag on Seperate Lines
-  from: https://gist.github.com/anonymous/f192e7dab6da31831f264dbf1947cb83 via @ingydotnet
-  tags: anchor indent 1.3-err tag
+  from: https://gist.github.com/anonymous/f192e7dab6da31831f264dbf1947cb83 via ingydotnet
+  tags: 1.3-err anchor indent tag unit
+  what:
+    An anchor on the mapping key line and a tag on the following indented line
+    both apply to the nested mapping.
+  spec:
+    96:c-ns-properties
+    200:s-l+block-collection
   yaml: |
     key: &anchor
      !!map

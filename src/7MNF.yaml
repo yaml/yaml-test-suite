@@ -1,7 +1,12 @@
 ---
 - name: Missing colon
-  from: '@perlpunk'
-  tags: error mapping
+  from: perlpunk
+  tags: error mapping unit
+  what:
+    A new unquoted block mapping key needs a colon even when its value is empty.
+  spec:
+    192:ns-l-block-map-implicit-entry
+    194:c-l-block-map-implicit-value
   fail: true
   yaml: |
     top1:

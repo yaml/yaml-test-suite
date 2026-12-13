@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 2.11. Mapping between Sequences
   from: http://www.yaml.org/spec/1.2/spec.html#id2760799
-  tags: complex-key explicit-key spec mapping sequence
+  tags: complex-key explicit-key mapping sequence spec unit
+  what:
+    Explicit mapping entries permit both block sequence and multiline flow
+    sequence keys, with sequences as their values.
+  spec:
+    189:c-l-block-map-explicit-entry
+    191:l-block-map-explicit-value
   yaml: |
     ? - Detroit Tigers
       - Chicago cubs

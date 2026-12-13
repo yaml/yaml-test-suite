@@ -1,7 +1,13 @@
 ---
 - name: Need document footer before directives
-  from: '@ingydotnet'
-  tags: directive error footer tag unknown-tag
+  from: ingydotnet
+  tags: directive error footer tag unit unknown-tag
+  what:
+    A tag directive introducing a new document requires an end marker after the
+    preceding document.
+  spec:
+    205:l-document-suffix
+    209:l-directive-document
   fail: true
   yaml: |
     !foo "bar"

@@ -1,7 +1,14 @@
 ---
 - name: Wrong indented sequence item
-  from: '@perlpunk'
-  tags: error sequence indent
+  from: perlpunk
+  tags: error indent sequence unit
+  what:
+    A dash at intermediate indentation cannot start a new sequence item after a
+    compact mapping entry.
+  spec:
+    63:s-indent
+    183:l+block-sequence
+    195:ns-l-compact-mapping
   fail: true
   yaml: |
     - key: value

@@ -1,7 +1,13 @@
 ---
 - name: Invalid item after end of flow sequence
-  from: '@perlpunk'
-  tags: error flow sequence
+  from: perlpunk
+  tags: error flow sequence unit
+  what:
+    A plain line after the closing bracket of a root flow sequence cannot be
+    another item in that document.
+  spec:
+    137:c-flow-sequence
+    208:l-explicit-document
   fail: true
   yaml: |
     ---

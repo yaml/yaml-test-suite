@@ -1,7 +1,13 @@
 ---
 - name: Three explicit integers in a block sequence
   from: IRC
-  tags: sequence tag
+  tags: sequence tag unit
+  what:
+    An explicit integer tag is retained on each scalar in a block sequence,
+    including a negative scalar.
+  spec:
+    99:c-ns-shorthand-tag
+    184:c-l-block-seq-entry
   yaml: |
     ---
     - !!int 1

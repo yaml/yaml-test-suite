@@ -1,7 +1,13 @@
 ---
 - name: Invalid comment after end of flow sequence
-  from: '@perlpunk'
-  tags: comment error flow sequence
+  from: perlpunk
+  tags: comment error flow sequence unit
+  what:
+    A hash immediately after a closing flow sequence bracket is rejected without
+    comment separation.
+  spec:
+    77:s-b-comment
+    137:c-flow-sequence
   fail: true
   yaml: |
     ---

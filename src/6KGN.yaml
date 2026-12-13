@@ -1,7 +1,13 @@
 ---
 - name: Anchor for empty node
   from: https://github.com/nodeca/js-yaml/issues/301
-  tags: alias anchor
+  tags: alias anchor unit
+  what:
+    An empty mapping value can carry an anchor referenced by a later alias.
+  spec:
+    101:c-ns-anchor-property
+    105:e-scalar
+    104:c-ns-alias-node
   yaml: |
     ---
     a: &anchor

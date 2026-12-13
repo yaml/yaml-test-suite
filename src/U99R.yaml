@@ -1,7 +1,13 @@
 ---
 - name: Invalid comma in tag
-  from: '@perlpunk'
-  tags: error tag
+  from: perlpunk
+  tags: error tag unit
+  what:
+    A comma after a tag cannot serve as separation between that tag and the
+    tagged block sequence value.
+  spec:
+    40:ns-tag-char
+    99:c-ns-shorthand-tag
   fail: true
   yaml: |
     - !!str, xxx

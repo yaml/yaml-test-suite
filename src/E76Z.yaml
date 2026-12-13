@@ -1,7 +1,13 @@
 ---
 - name: Aliases in Implicit Block Mapping
   from: NimYAML tests
-  tags: mapping alias
+  tags: alias mapping unit
+  what:
+    An implicit block pair can contain aliases as both key and value, separated
+    from the colon.
+  spec:
+    104:c-ns-alias-node
+    192:ns-l-block-map-implicit-entry
   yaml: |
     &a a: &b b
     *b : *a

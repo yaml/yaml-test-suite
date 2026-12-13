@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 9.3. Bare Documents
   from: http://www.yaml.org/spec/1.2/spec.html#id2801226
-  tags: spec footer 1.3-err
+  tags: 1.3-err footer spec unit
+  what:
+    Bare documents can be separated by end markers, and a comment-only gap
+    between markers does not create a document.
+  spec:
+    207:l-bare-document
+    205:l-document-suffix
+    211:l-yaml-stream
   yaml: |
     Bare
     document

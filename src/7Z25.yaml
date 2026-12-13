@@ -1,7 +1,13 @@
 ---
 - name: Bare document after document end marker
-  from: '@perlpunk'
-  tags: footer
+  from: perlpunk
+  tags: footer unit
+  what:
+    A document end marker permits a following bare mapping document without a
+    new start marker.
+  spec:
+    205:l-document-suffix
+    207:l-bare-document
   yaml: |
     ---
     scalar1

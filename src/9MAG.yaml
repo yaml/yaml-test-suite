@@ -1,7 +1,12 @@
 ---
 - name: Flow sequence with invalid comma at the beginning
-  from: '@perlpunk'
-  tags: error flow sequence
+  from: perlpunk
+  tags: error flow sequence unit
+  what:
+    A flow sequence cannot start with a comma before any entry.
+  spec:
+    138:ns-s-flow-seq-entries
+    7:c-collect-entry
   fail: true
   yaml: |
     ---

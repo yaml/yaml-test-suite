@@ -1,7 +1,14 @@
 ---
 - name: Zero-indented sequences in explicit mapping keys
-  from: '@perlpunk'
-  tags: explicit-key mapping sequence
+  from: perlpunk
+  tags: explicit-key mapping sequence unit
+  what:
+    Both sides of an explicit block mapping entry can be sequences aligned with
+    the entry indicators.
+  spec:
+    190:c-l-block-map-explicit-key
+    191:l-block-map-explicit-value
+    201:seq-spaces
   yaml: |
     ---
     ?

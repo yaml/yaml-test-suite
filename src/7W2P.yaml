@@ -1,7 +1,14 @@
 ---
 - name: Block Mapping with Missing Values
   from: NimYAML tests
-  tags: explicit-key mapping
+  tags: explicit-key mapping unit
+  what:
+    Both explicit keys without a value indicator and implicit keys with a bare
+    colon have empty values.
+  spec:
+    189:c-l-block-map-explicit-entry
+    194:c-l-block-map-implicit-value
+    106:e-node
   yaml: |
     ? a
     ? b

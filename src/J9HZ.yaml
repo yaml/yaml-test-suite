@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 2.9. Single Document with Two Comments
   from: http://www.yaml.org/spec/1.2/spec.html#id2760633
-  tags: mapping sequence spec comment
+  tags: comment mapping sequence spec unit
+  what:
+    An inline comment and an indented comment after mapping colons do not change
+    the nested sequence values.
+  spec:
+    77:s-b-comment
+    78:l-comment
+    194:c-l-block-map-implicit-value
   yaml: |
     ---
     hr: # 1998 hr ranking

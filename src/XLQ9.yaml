@@ -1,7 +1,13 @@
 ---
 - name: Multiline scalar that looks like a YAML directive
-  from: '@perlpunk'
-  tags: directive scalar
+  from: perlpunk
+  tags: directive scalar unit
+  what:
+    A percent sign and version-like text remain scalar content on a plain root
+    continuation line.
+  spec:
+    135:ns-plain-multi-line
+    134:s-ns-plain-next-line
   yaml: |
     ---
     scalar

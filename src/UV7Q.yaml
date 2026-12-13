@@ -1,7 +1,13 @@
 ---
 - name: Legal tab after indentation
-  from: '@ingydotnet'
-  tags: indent whitespace
+  from: ingydotnet
+  tags: indent unit whitespace
+  what:
+    A tab following sufficient indentation is consumed as separation when a
+    plain sequence item continues on the next line.
+  spec:
+    69:s-flow-line-prefix
+    134:s-ns-plain-next-line
   yaml: |
     x:
      - x

@@ -1,7 +1,13 @@
 ---
 - name: Comment in plain multiline value
-  from: https://gist.github.com/anonymous/deeb1ace28d5bf21fb56d80c13e2dc69 via @ingydotnet
-  tags: error comment scalar
+  from: https://gist.github.com/anonymous/deeb1ace28d5bf21fb56d80c13e2dc69 via ingydotnet
+  tags: comment error scalar unit
+  what:
+    A comment line terminates a plain mapping value, making subsequent scalar
+    continuation text invalid.
+  spec:
+    134:s-ns-plain-next-line
+    77:s-b-comment
   fail: true
   yaml: |
     key: word1

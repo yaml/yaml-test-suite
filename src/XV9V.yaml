@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 6.5. Empty Lines [1.3]
   from: 5GBF, modified for YAML 1.3
-  tags: literal spec scalar 1.3-mod
+  tags: 1.3-mod literal scalar spec unit
+  what:
+    An empty line within double quotes contributes a line feed, while clip
+    chomping discards the empty lines after literal content.
+  spec:
+    70:l-empty
+    74:s-flow-folded
+    166:l-chomped-empty
   yaml: |
     Folding:
       "Empty line

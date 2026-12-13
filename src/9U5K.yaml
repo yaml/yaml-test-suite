@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 2.12. Compact Nested Mapping
   from: http://www.yaml.org/spec/1.2/spec.html#id2760821
-  tags: spec mapping sequence
+  tags: mapping sequence spec unit
+  what:
+    A compact mapping starts on a sequence entry line and continues with fields
+    aligned to its first key.
+  spec:
+    195:ns-l-compact-mapping
+    187:l+block-mapping
   yaml: |
     ---
     # Products purchased

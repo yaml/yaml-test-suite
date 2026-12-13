@@ -1,7 +1,13 @@
 ---
 - name: Invalid content after document end marker
-  from: '@perlpunk'
-  tags: error footer
+  from: perlpunk
+  tags: error footer unit
+  what:
+    A document end marker allows trailing separation and comments but rejects a
+    following plain scalar on the same line.
+  spec:
+    204:c-document-end
+    79:s-l-comments
   fail: true
   yaml: |
     ---

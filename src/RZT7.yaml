@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 2.28. Log File
   from: http://www.yaml.org/spec/1.2/spec.html#id2761866
-  tags: spec header literal mapping sequence
+  tags: header literal mapping sequence spec
+  what:
+    A log stream with repeated start markers yields separate mapping documents
+    with multiline scalar values.
+  spec:
+    211:l-yaml-stream
+    208:l-explicit-document
+    196:s-l+block-node
   yaml: |
     ---
     Time: 2001-11-23 15:01:42 -5

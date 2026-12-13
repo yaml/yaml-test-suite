@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 7.2. Empty Content
   from: http://www.yaml.org/spec/1.2/spec.html#id2786720
-  tags: spec flow scalar tag
+  tags: flow scalar spec tag unit
+  what:
+    An explicitly tagged empty scalar can be either a key or a value in a flow
+    mapping.
+  spec:
+    105:e-scalar
+    97:c-ns-tag-property
   yaml: |
     {
       foo : !!str,

@@ -1,7 +1,12 @@
 ---
 - name: Flow Sequence in Flow Mapping
   from: NimYAML tests
-  tags: complex-key sequence mapping flow
+  tags: complex-key flow mapping sequence unit
+  what:
+    A flow sequence can be either a value or a complex key in a flow mapping.
+  spec:
+    137:c-flow-sequence
+    144:ns-flow-map-implicit-entry
   yaml: |
     {a: [b, c], [d, e]: f}
   tree: |

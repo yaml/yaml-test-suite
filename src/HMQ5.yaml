@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 6.23. Node Properties
   from: http://www.yaml.org/spec/1.2/spec.html#id2783940
-  tags: spec tag alias
+  tags: alias spec tag unit
+  what:
+    A quoted mapping key can carry a tag and anchor, and a later mapping value
+    can refer to that key by alias.
+  spec:
+    96:c-ns-properties
+    104:c-ns-alias-node
   yaml: |
     !!str &a1 "foo":
       !!str bar

@@ -1,7 +1,12 @@
 ---
 - name: Extra words on %YAML directive
-  from: '@ingydotnet'
-  tags: directive
+  from: ingydotnet
+  tags: directive unit
+  what:
+    A recognized YAML directive cannot have an extra word after its version.
+  spec:
+    86:ns-yaml-directive
+    87:ns-yaml-version
   fail: true
   yaml: |
     %YAML 1.2 foo

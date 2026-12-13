@@ -1,7 +1,13 @@
 ---
 - name: Invalid document-end marker in single quoted string
-  from: '@perlpunk'
-  tags: footer single error
+  from: perlpunk
+  tags: error footer single unit
+  what:
+    A document end marker at column zero is forbidden inside a single-quoted
+    scalar.
+  spec:
+    206:c-forbidden
+    125:nb-single-multi-line
   fail: true
   yaml: |
     ---

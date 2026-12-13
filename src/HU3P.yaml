@@ -1,7 +1,13 @@
 ---
 - name: Invalid Mapping in plain scalar
-  from: https://gist.github.com/anonymous/d305fd8e54cfe7a484088c91a8a2e533 via @ingydotnet
-  tags: error mapping scalar
+  from: https://gist.github.com/anonymous/d305fd8e54cfe7a484088c91a8a2e533 via ingydotnet
+  tags: error mapping scalar unit
+  what:
+    A continuation line containing a colon followed by a space cannot extend an
+    existing plain mapping value.
+  spec:
+    130:ns-plain-char
+    135:ns-plain-multi-line
   fail: true
   yaml: |
     key:

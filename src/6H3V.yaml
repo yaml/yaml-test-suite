@@ -1,7 +1,13 @@
 ---
 - name: Backslashes in singlequotes
-  from: '@perlpunk'
-  tags: scalar single
+  from: perlpunk
+  tags: scalar single unit
+  what:
+    A backslash inside a single-quoted scalar is literal and cannot escape the
+    closing quote.
+  spec:
+    118:nb-single-char
+    120:c-single-quoted
   yaml: |
     'foo: bar\': baz'
   tree: |

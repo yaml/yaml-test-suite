@@ -1,7 +1,13 @@
 ---
 - name: Comment without whitespace after block scalar indicator
-  from: '@perlpunk'
-  tags: folded comment error whitespace
+  from: perlpunk
+  tags: comment error folded unit whitespace
+  what:
+    The comment indicator after a folded scalar header must be separated from
+    the folded indicator.
+  spec:
+    162:c-b-block-header
+    77:s-b-comment
   fail: true
   yaml: |
     block: ># comment

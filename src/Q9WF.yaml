@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 6.12. Separation Spaces
   from: http://www.yaml.org/spec/1.2/spec.html#id2780989
-  tags: complex-key flow spec comment whitespace 1.3-err
+  tags: 1.3-err comment complex-key flow spec unit whitespace
+  what:
+    A flow mapping used as a block key can precede a comment and a nested
+    mapping whose colons also have trailing comments.
+  spec:
+    81:s-separate-lines
+    77:s-b-comment
+    193:ns-s-block-map-implicit-key
   yaml: |
     { first: Sammy, last: Sosa }:
     # Statistics:

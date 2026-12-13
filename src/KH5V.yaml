@@ -1,7 +1,13 @@
 ---
 - name: Inline tabs in double quoted
-  from: '@ingydotnet'
-  tags: double whitespace
+  from: ingydotnet
+  tags: double unit whitespace
+  what:
+    A backslash-t escape within a double-quoted line contributes one tab to the
+    scalar.
+  spec:
+    45:ns-esc-horizontal-tab
+    111:nb-double-one-line
   yaml: |
     "1 inline\ttab"
   tree: |
@@ -13,7 +19,13 @@
   json: |
     "1 inline\ttab"
 
-- yaml: |
+- what:
+    A backslash followed by a literal tab within a double-quoted line
+    contributes one tab.
+  spec:
+    45:ns-esc-horizontal-tab
+    111:nb-double-one-line
+  yaml: |
     "2 inline\——»tab"
   tree: |
     +STR
@@ -26,7 +38,12 @@
   dump: |
     "2 inline\ttab"
 
-- yaml: |
+- what:
+    A literal tab within a double-quoted text line is retained.
+  spec:
+    107:nb-double-char
+    32:s-tab
+  yaml: |
     "3 inline———»tab"
   tree: |
     +STR

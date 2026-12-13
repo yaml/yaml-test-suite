@@ -1,7 +1,13 @@
 ---
 - name: Flow Mapping Key on two lines
-  from: '@perlpunk'
-  tags: error flow mapping
+  from: perlpunk
+  tags: error flow mapping unit
+  what:
+    A flow collection used as an implicit block key cannot span multiple
+    physical lines.
+  spec:
+    155:c-s-implicit-json-key
+    193:ns-s-block-map-implicit-key
   fail: true
   yaml: |
     [23

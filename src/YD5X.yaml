@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 2.5. Sequence of Sequences
   from: http://www.yaml.org/spec/1.2/spec.html#id2760351
-  tags: spec sequence
+  tags: sequence spec unit
+  what:
+    Block sequence entries can each contain a flow sequence, with separation
+    spaces ignored around commas.
+  spec:
+    183:l+block-sequence
+    137:c-flow-sequence
   yaml: |
     - [name        , hr, avg  ]
     - [Mark McGwire, 65, 0.278]

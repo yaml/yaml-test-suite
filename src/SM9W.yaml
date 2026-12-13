@@ -1,7 +1,12 @@
 ---
 - name: Single character streams
-  from: '@ingydotnet'
-  tags: sequence
+  from: ingydotnet
+  tags: sequence unit
+  what:
+    A single dash at end of input begins a block sequence with one empty item.
+  spec:
+    184:c-l-block-seq-entry
+    106:e-node
   yaml: |
     -∎
   tree: |
@@ -17,7 +22,13 @@
   dump: |
     -
 
-- tags: mapping
+- tags: mapping unit
+  what:
+    A single colon at end of input forms a block mapping with an empty key and
+    value.
+  spec:
+    194:c-l-block-map-implicit-value
+    105:e-scalar
   yaml: |
     :∎
   tree: |

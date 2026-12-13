@@ -1,7 +1,13 @@
 ---
 - name: Aliases in Explicit Block Mapping
   from: NimYAML tests
-  tags: alias explicit-key empty-key
+  tags: alias empty-key explicit-key unit
+  what:
+    An alias can be an explicit block mapping value with an omitted key.
+  spec:
+    189:c-l-block-map-explicit-entry
+    191:l-block-map-explicit-value
+    104:c-ns-alias-node
   yaml: |
     ? &a a
     : &b b

@@ -1,7 +1,13 @@
 ---
 - name: Flow Mapping
   from: https://github.com/ingydotnet/yaml-pegex-pm/blob/master/test/mapping.tml
-  tags: flow mapping
+  tags: flow mapping unit
+  what:
+    A flow mapping emits a key and value for each of its two comma-separated
+    pairs.
+  spec:
+    140:c-flow-mapping
+    141:ns-s-flow-map-entries
   yaml: |
     {foo: you, bar: far}
   tree: |

@@ -1,7 +1,13 @@
 ---
 - name: Empty flow collections
-  from: '@perlpunk'
-  tags: flow mapping sequence
+  from: perlpunk
+  tags: flow mapping sequence unit
+  what:
+    Empty flow sequences and mappings retain their distinct collection types in
+    nested block contexts.
+  spec:
+    137:c-flow-sequence
+    140:c-flow-mapping
   yaml: |
     ---
     nested sequences:

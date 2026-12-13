@@ -1,7 +1,13 @@
 ---
 - name: Bad indentation in mapping (2)
-  from: '@perlpunk'
-  tags: error mapping indent double
+  from: perlpunk
+  tags: double error indent mapping unit
+  what:
+    A more-indented second key after a complete quoted value cannot be a sibling
+    in the nested mapping.
+  spec:
+    63:s-indent
+    187:l+block-mapping
   fail: true
   yaml: |
     map:
