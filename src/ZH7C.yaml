@@ -1,7 +1,13 @@
 ---
 - name: Anchors in Mapping
   from: NimYAML tests
-  tags: anchor mapping
+  tags: anchor mapping unit
+  what:
+    An anchor before a block mapping key belongs to that key, and an anchor
+    after the colon belongs to its value.
+  spec:
+    101:c-ns-anchor-property
+    192:ns-l-block-map-implicit-entry
   yaml: |
     &a a: b
     c: &d d

@@ -1,7 +1,13 @@
 ---
 - name: Colon at the beginning of adjacent flow scalar
-  from: '@perlpunk'
-  tags: flow mapping scalar
+  from: perlpunk
+  tags: flow mapping scalar unit
+  what:
+    After a quoted flow key, the first colon introduces the adjacent value and a
+    second colon can begin its plain content.
+  spec:
+    149:c-ns-flow-map-adjacent-value
+    126:ns-plain-first
   yaml: |
     - { "key":value }
     - { "key"::value }

@@ -1,7 +1,13 @@
 ---
 - name: Anchor before sequence entry on same line
-  from: '@perlpunk'
-  tags: anchor error sequence
+  from: perlpunk
+  tags: anchor error sequence unit
+  what:
+    An anchor cannot precede the first block sequence dash on the same root
+    line.
+  spec:
+    200:s-l+block-collection
+    101:c-ns-anchor-property
   fail: true
   yaml: |
     &anchor - sequence entry

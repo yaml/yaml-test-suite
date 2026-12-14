@@ -1,7 +1,14 @@
 ---
 - name: Various location of anchors in flow sequence
-  from: '@perlpunk'
+  from: perlpunk
   tags: anchor flow mapping sequence
+  what:
+    Anchors can apply to a flow sequence, to keys in its compact or braced
+    mappings and to a braced mapping as a whole.
+  spec:
+    101:c-ns-anchor-property
+    150:ns-flow-pair
+    140:c-flow-mapping
   yaml: |
     &flowseq [
      a: b,

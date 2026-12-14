@@ -1,7 +1,13 @@
 ---
 - name: Flow mapping edge cases
-  from: '@ingydotnet'
-  tags: edge flow mapping
+  from: ingydotnet
+  tags: edge flow mapping unit
+  what:
+    A colon at the start of a plain flow mapping value is content when followed
+    by a flow-safe character.
+  spec:
+    147:c-ns-flow-map-separate-value
+    126:ns-plain-first
   yaml: |
     {x: :x}
   tree: |

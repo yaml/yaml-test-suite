@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 2.24. Global Tags
   from: http://www.yaml.org/spec/1.2/spec.html#id2761719
-  tags: spec tag alias directive local-tag
+  tags: alias directive local-tag spec tag
+  what:
+    A redefined primary handle expands tags on a root sequence and its entries,
+    alongside an anchor and alias shared across entries.
+  spec:
+    88:ns-tag-directive
+    99:c-ns-shorthand-tag
+    104:c-ns-alias-node
   yaml: |
     %TAG ! tag:clarkevans.com,2002:
     --- !shape

@@ -1,7 +1,14 @@
 ---
 - name: Tag shorthand used in documents but only defined in the first
   from: IRC
-  tags: error directive tag
+  tags: directive error tag unit
+  what:
+    A named tag handle declared for the first document is unavailable in later
+    documents without another declaration.
+  spec:
+    88:ns-tag-directive
+    99:c-ns-shorthand-tag
+    208:l-explicit-document
   fail: true
   yaml: |
     %TAG !prefix! tag:example.com,2011:

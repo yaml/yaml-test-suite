@@ -1,7 +1,13 @@
 ---
 - name: Trailing line of spaces
-  from: '@ingydotnet'
-  tags: whitespace
+  from: ingydotnet
+  tags: unit whitespace
+  what:
+    A final whitespace-only literal line followed by a newline is handled by
+    clip chomping.
+  spec:
+    173:l-literal-content
+    166:l-chomped-empty
   yaml: |
     foo: |
       x
@@ -23,7 +29,13 @@
     ---
     foo: "x\n \n"
 
-- yaml: |
+- what:
+    A final whitespace-only literal line can end at end of input without a
+    newline.
+  spec:
+    173:l-literal-content
+    165:b-chomped-last
+  yaml: |
     foo: |
       x
     ␣␣␣∎

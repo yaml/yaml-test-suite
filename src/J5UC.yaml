@@ -1,7 +1,13 @@
 ---
 - name: Multiple Pair Block Mapping
   from: https://github.com/ingydotnet/yaml-pegex-pm/blob/master/test/mapping.tml
-  tags: mapping
+  tags: mapping unit
+  what:
+    Several aligned key-value lines produce separate entries in one block
+    mapping.
+  spec:
+    187:l+block-mapping
+    188:ns-l-block-map-entry
   yaml: |
     foo: blue
     bar: arrr

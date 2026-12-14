@@ -1,7 +1,13 @@
 ---
 - name: Block Mapping with Multiline Scalars
   from: NimYAML tests
-  tags: explicit-key mapping scalar
+  tags: explicit-key mapping scalar unit
+  what:
+    Explicit keys and values can be multiline plain scalars, including a final
+    explicit key with no value.
+  spec:
+    189:c-l-block-map-explicit-entry
+    135:ns-plain-multi-line
   yaml: |
     ? a
       true

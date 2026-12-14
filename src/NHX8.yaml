@@ -1,7 +1,14 @@
 ---
 - name: Empty Lines at End of Document
   from: NimYAML tests
-  tags: empty-key whitespace
+  tags: empty-key unit whitespace
+  what:
+    Trailing blank lines do not add content to an empty key or value in a
+    one-pair block mapping.
+  spec:
+    194:c-l-block-map-implicit-value
+    105:e-scalar
+    78:l-comment
   yaml: |
     :
     ↵

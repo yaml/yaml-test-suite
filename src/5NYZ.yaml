@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 6.9. Separated Comment
   from: http://www.yaml.org/spec/1.2/spec.html#id2780342
-  tags: mapping spec comment
+  tags: comment mapping spec unit
+  what:
+    A separated comment after a block mapping colon is discarded before the
+    value on the next line.
+  spec:
+    77:s-b-comment
+    81:s-separate-lines
   yaml: |
     key:    # Comment
       value

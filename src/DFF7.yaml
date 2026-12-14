@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 7.16. Flow Mapping Entries
   from: http://www.yaml.org/spec/1.2/spec.html#id2791260
-  tags: explicit-key spec flow mapping
+  tags: explicit-key flow mapping spec unit
+  what:
+    A flow mapping accepts both explicit and implicit entries, and a bare
+    question mark yields an empty key and value.
+  spec:
+    143:ns-flow-map-explicit-entry
+    144:ns-flow-map-implicit-entry
+    106:e-node
   yaml: |
     {
     ? explicit: entry,

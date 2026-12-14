@@ -1,7 +1,12 @@
 ---
 - name: Block Sequence in Block Mapping
   from: NimYAML tests
-  tags: mapping sequence
+  tags: mapping sequence unit
+  what:
+    An indented block sequence is the value of the preceding block mapping key.
+  spec:
+    194:c-l-block-map-implicit-value
+    183:l+block-sequence
   yaml: |
     key:
      - item1

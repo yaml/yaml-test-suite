@@ -1,7 +1,13 @@
 ---
 - name: Trailing comment in multiline plain scalar
-  from: '@perlpunk'
-  tags: comment error scalar
+  from: perlpunk
+  tags: comment error scalar unit
+  what:
+    A trailing comment on a continuation line ends a multiline plain scalar
+    before a subsequent line can extend it.
+  spec:
+    134:s-ns-plain-next-line
+    77:s-b-comment
   fail: true
   yaml: |
     ---

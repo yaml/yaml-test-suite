@@ -1,7 +1,13 @@
 ---
 - name: Multiline unidented double quoted block key
-  from: '@ingydotnet'
-  tags: indent
+  from: ingydotnet
+  tags: indent unit
+  what:
+    An unindented double-quoted continuation cannot form an implicit key inside
+    a nested block sequence.
+  spec:
+    69:s-flow-line-prefix
+    155:c-s-implicit-json-key
   fail: true
   yaml: |
     - - "bar

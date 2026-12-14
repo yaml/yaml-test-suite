@@ -1,7 +1,13 @@
 ---
 - name: Empty implicit key in single pair flow sequences
-  from: '@perlpunk'
-  tags: empty-key flow sequence
+  from: perlpunk
+  tags: empty-key flow sequence unit
+  what:
+    A compact mapping in a flow sequence can omit its key regardless of spacing
+    before the colon.
+  spec:
+    146:c-ns-flow-map-empty-key-entry
+    152:ns-flow-pair-yaml-key-entry
   yaml: |
     - [ : empty key ]
     - [: another empty key]

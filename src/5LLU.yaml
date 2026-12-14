@@ -1,7 +1,13 @@
 ---
 - name: Block scalar with wrong indented line after spaces only
-  from: '@perlpunk'
-  tags: error folded whitespace
+  from: perlpunk
+  tags: error folded unit whitespace
+  what:
+    Leading blank lines in a folded scalar cannot be more indented than its
+    first nonempty content line.
+  spec:
+    163:c-indentation-indicator
+    182:l-folded-content
   fail: true
   yaml: |
     block scalar: >

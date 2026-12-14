@@ -1,7 +1,12 @@
 ---
 - name: Spec Example 7.18. Flow Mapping Adjacent Values
   from: http://www.yaml.org/spec/1.2/spec.html#id2792073
-  tags: spec flow mapping
+  tags: flow mapping spec unit
+  what:
+    Quoted flow mapping keys can have adjacent, separated or empty values.
+  spec:
+    148:c-ns-flow-map-json-key-entry
+    149:c-ns-flow-map-adjacent-value
   yaml: |
     {
     "adjacent":value,

@@ -1,7 +1,13 @@
 ---
 - name: Multiline Scalar in Mapping
   from: NimYAML tests
-  tags: scalar
+  tags: scalar unit
+  what:
+    Plain mapping values can continue at a greater indentation whether they
+    start on the key line or the next line.
+  spec:
+    135:ns-plain-multi-line
+    194:c-l-block-map-implicit-value
   yaml: |
     a: b
      c

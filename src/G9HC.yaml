@@ -1,7 +1,14 @@
 ---
 - name: Invalid anchor in zero indented sequence
-  from: '@perlpunk'
-  tags: anchor error sequence
+  from: perlpunk
+  tags: anchor error sequence unit
+  what:
+    A property on its own line at the mapping indentation cannot anchor an
+    indentless sequence value in this position.
+  spec:
+    201:seq-spaces
+    200:s-l+block-collection
+    101:c-ns-anchor-property
   fail: true
   yaml: |
     ---

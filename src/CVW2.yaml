@@ -1,7 +1,14 @@
 ---
 - name: Invalid comment after comma
-  from: '@perlpunk'
-  tags: comment error flow sequence
+  from: perlpunk
+  tags: comment error flow sequence unit
+  what:
+    A hash immediately after a flow sequence separator lacks the separation
+    required for a comment.
+  spec:
+    66:s-separate-in-line
+    77:s-b-comment
+    138:ns-s-flow-seq-entries
   fail: true
   yaml: |
     ---

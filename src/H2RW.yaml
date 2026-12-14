@@ -1,7 +1,14 @@
 ---
 - name: Blank lines
   from: IRC discussion with leont
-  tags: comment literal scalar whitespace
+  tags: comment literal scalar unit whitespace
+  what:
+    Blank lines between mapping entries are ignored, while internal literal
+    scalar lines retain characters beyond the indentation prefix.
+  spec:
+    78:l-comment
+    70:l-empty
+    173:l-literal-content
   yaml: |
     foo: 1
 

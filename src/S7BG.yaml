@@ -1,7 +1,12 @@
 ---
 - name: Colon followed by comma
-  from: '@perlpunk'
-  tags: scalar
+  from: perlpunk
+  tags: scalar unit
+  what:
+    A colon followed by a comma can begin a plain scalar in a block sequence.
+  spec:
+    126:ns-plain-first
+    128:ns-plain-safe-out
   yaml: |
     ---
     - :,

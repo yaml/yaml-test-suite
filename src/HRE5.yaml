@@ -1,7 +1,12 @@
 ---
 - name: Double quoted scalar with escaped single quote
   from: https://github.com/yaml/libyaml/issues/68
-  tags: double error single
+  tags: double error single unit
+  what:
+    A backslash followed by an apostrophe is an invalid escape in a
+    double-quoted scalar.
+  spec:
+    62:c-ns-esc-char
   fail: true
   yaml: |
     ---

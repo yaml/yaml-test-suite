@@ -1,7 +1,13 @@
 ---
 - name: Tags in Implicit Mapping
   from: NimYAML tests
-  tags: tag mapping
+  tags: mapping tag unit
+  what:
+    Explicit tags apply separately to keys and values of an implicit block
+    mapping.
+  spec:
+    97:c-ns-tag-property
+    192:ns-l-block-map-implicit-entry
   yaml: |
     !!str a: b
     c: !!int 42

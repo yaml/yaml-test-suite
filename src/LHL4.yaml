@@ -1,7 +1,12 @@
 ---
 - name: Invalid tag
-  from: '@perlpunk'
-  tags: error tag
+  from: perlpunk
+  tags: error tag unit
+  what:
+    Unescaped braces are invalid in a tag shorthand suffix.
+  spec:
+    40:ns-tag-char
+    99:c-ns-shorthand-tag
   fail: true
   yaml: |
     ---

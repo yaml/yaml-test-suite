@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 2.1. Sequence of Scalars
   from: http://www.yaml.org/spec/1.2/spec.html#id2759963
-  tags: spec sequence
+  tags: sequence spec unit
+  what:
+    Three plain scalar lines with aligned dashes form one block sequence in
+    source order.
+  spec:
+    183:l+block-sequence
+    184:c-l-block-seq-entry
   yaml: |
     - Mark McGwire
     - Sammy Sosa

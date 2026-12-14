@@ -1,7 +1,12 @@
 ---
 - name: Single Pair Block Mapping
   from: https://github.com/ingydotnet/yaml-pegex-pm/blob/master/test/mapping.tml
-  tags: simple mapping
+  tags: mapping simple unit
+  what:
+    A single plain key and separated value form a one-pair block mapping.
+  spec:
+    187:l+block-mapping
+    192:ns-l-block-map-implicit-entry
   yaml: |
     foo: bar
   tree: |

@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 7.13. Flow Sequence
   from: http://www.yaml.org/spec/1.2/spec.html#id2790506
-  tags: spec flow sequence
+  tags: flow sequence spec unit
+  what:
+    Flow sequences accept a trailing comma and allow varied spacing around item
+    separators.
+  spec:
+    137:c-flow-sequence
+    138:ns-s-flow-seq-entries
   yaml: |
     - [ one, two, ]
     - [three ,four]

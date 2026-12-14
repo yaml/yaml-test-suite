@@ -1,7 +1,12 @@
 ---
 - name: Directive by itself with no document
-  from: '@ingydotnet'
-  tags: error directive
+  from: ingydotnet
+  tags: directive error unit
+  what:
+    A YAML version directive must be followed by an explicit document.
+  spec:
+    209:l-directive-document
+    208:l-explicit-document
   fail: true
   yaml: |
     %YAML 1.2

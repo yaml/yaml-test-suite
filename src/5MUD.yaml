@@ -1,7 +1,13 @@
 ---
 - name: Colon and adjacent value on next line
-  from: '@perlpunk'
-  tags: double flow mapping
+  from: perlpunk
+  tags: double flow mapping unit
+  what:
+    A quoted flow key allows an adjacent plain value even when the colon starts
+    on the next line.
+  spec:
+    148:c-ns-flow-map-json-key-entry
+    149:c-ns-flow-map-adjacent-value
   yaml: |
     ---
     { "foo"

@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 8.15. Block Sequence Entry Types
   from: http://www.yaml.org/spec/1.2/spec.html#id2797944
-  tags: comment spec literal sequence
+  tags: comment literal sequence spec
+  what:
+    Block sequence entries can be empty, block scalars, compact nested sequences
+    or compact mappings.
+  spec:
+    184:c-l-block-seq-entry
+    186:ns-l-compact-sequence
+    195:ns-l-compact-mapping
   yaml: |
     - # Empty
     - |

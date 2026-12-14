@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 5.7. Block Scalar Indicators
   from: http://www.yaml.org/spec/1.2/spec.html#id2773653
-  tags: spec literal folded scalar
+  tags: folded literal scalar spec unit
+  what:
+    The literal indicator preserves the break between text lines, and the folded
+    indicator turns it into a space.
+  spec:
+    170:c-l+literal
+    174:c-l+folded
   yaml: |
     literal: |
       some

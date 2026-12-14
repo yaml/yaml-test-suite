@@ -1,7 +1,12 @@
 ---
 - name: Two document start markers
-  from: '@perlpunk'
-  tags: header
+  from: perlpunk
+  tags: header unit
+  what:
+    Consecutive document start markers introduce two empty documents.
+  spec:
+    208:l-explicit-document
+    106:e-node
   yaml: |
     ---
     ---

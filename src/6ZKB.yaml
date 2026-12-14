@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 9.6. Stream
   from: http://www.yaml.org/spec/1.2/spec.html#id2801896
-  tags: spec header 1.3-err
+  tags: 1.3-err header spec
+  what:
+    A stream can combine a bare document, an empty explicit document and a
+    document introduced by a version directive.
+  spec:
+    211:l-yaml-stream
+    208:l-explicit-document
+    209:l-directive-document
   yaml: |
     Document
     ---

@@ -1,7 +1,13 @@
 ---
 - name: Single Pair Implicit Entries
-  from: '@perlpunk, Spec Example 7.21'
-  tags: flow mapping sequence
+  from: perlpunk, Spec Example 7.21
+  tags: flow mapping sequence unit
+  what:
+    Compact pairs in flow sequences allow separated values after plain keys and
+    adjacent values after quoted or flow collection keys.
+  spec:
+    152:ns-flow-pair-yaml-key-entry
+    153:c-ns-flow-pair-json-key-entry
   yaml: |
     - [ YAML : separate ]
     - [ "JSON like":adjacent ]

@@ -1,7 +1,12 @@
 ---
 - name: Literal unicode
-  from: '@perlpunk'
-  tags: scalar
+  from: perlpunk
+  tags: scalar unit
+  what:
+    Printable non-ASCII symbols appear unchanged in a plain scalar.
+  spec:
+    1:c-printable
+    130:ns-plain-char
   yaml: |
     ---
     wanted: love ♥ and peace ☮

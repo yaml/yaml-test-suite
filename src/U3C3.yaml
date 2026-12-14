@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 6.16. “TAG” directive
   from: http://www.yaml.org/spec/1.2/spec.html#id2782252
-  tags: spec header tag
+  tags: header spec tag unit
+  what:
+    A named tag handle expands a scalar tag using the prefix from the document's
+    tag directive.
+  spec:
+    88:ns-tag-directive
+    92:c-named-tag-handle
+    99:c-ns-shorthand-tag
   yaml: |
     %TAG !yaml! tag:yaml.org,2002:
     ---

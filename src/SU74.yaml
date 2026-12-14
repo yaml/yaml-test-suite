@@ -1,7 +1,12 @@
 ---
 - name: Anchor and alias as mapping key
-  from: '@perlpunk'
-  tags: error anchor alias mapping
+  from: perlpunk
+  tags: alias anchor error mapping unit
+  what:
+    An alias used as an implicit mapping key cannot carry its own anchor.
+  spec:
+    104:c-ns-alias-node
+    193:ns-s-block-map-implicit-key
   fail: true
   yaml: |
     key1: &alias value1

@@ -1,7 +1,13 @@
 ---
 - name: Nested implicit complex keys
-  from: '@perlpunk'
-  tags: complex-key flow mapping sequence
+  from: perlpunk
+  tags: complex-key flow mapping sequence unit
+  what:
+    A compact flow pair can use a nested flow sequence containing another
+    compact pair as its key.
+  spec:
+    152:ns-flow-pair-yaml-key-entry
+    137:c-flow-sequence
   yaml: |
     ---
     [

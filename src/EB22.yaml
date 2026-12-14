@@ -1,7 +1,13 @@
 ---
 - name: Missing document-end marker before directive
-  from: '@perlpunk'
-  tags: error directive footer
+  from: perlpunk
+  tags: directive error footer unit
+  what:
+    A YAML version directive cannot start a new document before the preceding
+    scalar document has an end marker.
+  spec:
+    205:l-document-suffix
+    209:l-directive-document
   fail: true
   yaml: |
     ---

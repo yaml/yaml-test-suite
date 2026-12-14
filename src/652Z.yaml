@@ -1,7 +1,13 @@
 ---
 - name: Question mark at start of flow key
-  from: '@ingydotnet'
-  tags: flow
+  from: ingydotnet
+  tags: flow unit
+  what:
+    A question mark followed directly by a flow-safe character can begin a plain
+    flow mapping key.
+  spec:
+    126:ns-plain-first
+    129:ns-plain-safe-in
   yaml: |
     { ?foo: bar,
     bar: 42

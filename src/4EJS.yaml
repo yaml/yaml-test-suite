@@ -1,7 +1,12 @@
 ---
 - name: Invalid tabs as indendation in a mapping
   from: https://github.com/nodeca/js-yaml/issues/80
-  tags: error mapping whitespace
+  tags: error mapping unit whitespace
+  what:
+    Tabs cannot supply the indentation for nested block mappings.
+  spec:
+    63:s-indent
+    187:l+block-mapping
   fail: true
   yaml: |
     ---

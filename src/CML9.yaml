@@ -1,7 +1,13 @@
 ---
 - name: Missing comma in flow
-  from: ihttps://gist.github.com/anonymous/4ba3365607cc14b4f656e391b45bf4f4 via @ingydotnet
-  tags: error flow comment
+  from: ihttps://gist.github.com/anonymous/4ba3365607cc14b4f656e391b45bf4f4 via ingydotnet
+  tags: comment error flow unit
+  what:
+    A comment between two flow sequence values does not provide the required
+    comma.
+  spec:
+    138:ns-s-flow-seq-entries
+    77:s-b-comment
   fail: true
   yaml: |
     key: [ word1

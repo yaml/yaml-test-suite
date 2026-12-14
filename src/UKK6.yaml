@@ -1,7 +1,13 @@
 ---
 - name: Syntax character edge cases
-  from: '@ingydotnet'
-  tags: edge empty-key
+  from: ingydotnet
+  tags: edge empty-key unit
+  what:
+    A lone colon after a block sequence dash forms a compact mapping with both
+    nodes empty.
+  spec:
+    195:ns-l-compact-mapping
+    105:e-scalar
   yaml: |
     - :
   tree: |
@@ -16,7 +22,14 @@
      -DOC
     -STR
 
-- yaml: |
+- what:
+    Two colons at the root form a mapping with a colon as its key and an empty
+    value.
+  spec:
+    126:ns-plain-first
+    193:ns-s-block-map-implicit-key
+    106:e-node
+  yaml: |
     ::
   tree: |
     +STR
@@ -32,7 +45,13 @@
       ":": null
     }
 
-- yaml: |
+- what:
+    A lone exclamation mark represents an explicit non-specific tag on an empty
+    root scalar.
+  spec:
+    100:c-non-specific-tag
+    105:e-scalar
+  yaml: |
     !
   tree: |
     +STR

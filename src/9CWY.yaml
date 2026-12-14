@@ -1,7 +1,13 @@
 ---
 - name: Invalid scalar at the end of mapping
-  from: '@perlpunk'
-  tags: error mapping sequence
+  from: perlpunk
+  tags: error mapping sequence unit
+  what:
+    A bare scalar at the mapping indentation cannot follow a completed mapping
+    entry.
+  spec:
+    187:l+block-mapping
+    188:ns-l-block-map-entry
   fail: true
   yaml: |
     key:

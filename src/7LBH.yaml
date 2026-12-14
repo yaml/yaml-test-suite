@@ -1,7 +1,13 @@
 ---
 - name: Multiline double quoted implicit keys
-  from: '@perlpunk'
-  tags: error double
+  from: perlpunk
+  tags: double error unit
+  what:
+    An escaped newline is allowed in a double-quoted implicit block key, but a
+    physical newline is forbidden.
+  spec:
+    155:c-s-implicit-json-key
+    111:nb-double-one-line
   fail: true
   yaml: |
     "a\nb": 1

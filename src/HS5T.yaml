@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 7.12. Plain Lines
   from: http://www.yaml.org/spec/1.2/spec.html#id2789986
-  tags: spec scalar whitespace upto-1.2
+  tags: scalar spec unit upto-1.2 whitespace
+  what:
+    A multiline plain root scalar folds adjacent lines, preserves the blank-line
+    break and discards continuation prefix whitespace.
+  spec:
+    135:ns-plain-multi-line
+    69:s-flow-line-prefix
+    73:b-l-folded
   yaml: |
     1st non-empty
 

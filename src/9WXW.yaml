@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 6.18. Primary Tag Handle
   from: http://www.yaml.org/spec/1.2/spec.html#id2782728
-  tags: local-tag spec directive tag unknown-tag 1.3-err
+  tags: 1.3-err directive local-tag spec tag unit unknown-tag
+  what:
+    A primary tag handle expands locally before a directive and uses the
+    declared global prefix in the following document.
+  spec:
+    90:c-primary-tag-handle
+    88:ns-tag-directive
   yaml: |
     # Private
     !foo "bar"

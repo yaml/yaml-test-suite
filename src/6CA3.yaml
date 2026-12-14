@@ -1,7 +1,13 @@
 ---
 - name: Tab indented top flow
-  from: '@ingydotnet'
-  tags: indent whitespace
+  from: ingydotnet
+  tags: indent unit whitespace
+  what:
+    Tabs can prefix lines of a root flow sequence when block indentation is
+    unnecessary.
+  spec:
+    69:s-flow-line-prefix
+    197:s-l+flow-in-block
   yaml: |
     ————»[
     ————»]

@@ -1,7 +1,13 @@
 ---
 - name: Leading tab content in literals
-  from: '@ingydotnet'
-  tags: indent literal whitespace
+  from: ingydotnet
+  tags: indent literal unit whitespace
+  what:
+    A tab after the required literal indentation is content, and strip chomping
+    removes the trailing break.
+  spec:
+    171:l-nb-literal-text
+    167:l-strip-empty
   yaml: |
     foo: |-
      ——»bar
@@ -20,6 +26,12 @@
     foo: |-
       ——»bar
 
-- yaml: |
+- what:
+    A tab after the literal indentation is content even when the final line ends
+    at end of input.
+  spec:
+    171:l-nb-literal-text
+    165:b-chomped-last
+  yaml: |
     foo: |-
      ——»bar∎

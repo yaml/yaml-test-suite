@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 2.16. Indentation determines scope
   from: http://www.yaml.org/spec/1.2/spec.html#id2761083
-  tags: spec folded literal
+  tags: folded literal spec unit
+  what:
+    Dedenting to the mapping key indentation ends both folded and literal block
+    values.
+  spec:
+    63:s-indent
+    182:l-folded-content
+    173:l-literal-content
   yaml: |
     name: Mark McGwire
     accomplishment: >

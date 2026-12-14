@@ -1,7 +1,13 @@
 ---
 - name: Block Mappings in Block Sequence
   from: NimYAML tests
-  tags: mapping sequence
+  tags: mapping sequence unit
+  what:
+    A block mapping can begin on the sequence entry line or on a more-indented
+    line after a bare dash.
+  spec:
+    195:ns-l-compact-mapping
+    185:s-l+block-indented
   yaml: |2
      - key: value
        key2: value2

@@ -1,7 +1,13 @@
 ---
 - name: Plain mapping key ending with colon
-  from: '@perlpunk'
-  tags: mapping scalar
+  from: perlpunk
+  tags: mapping scalar unit
+  what:
+    Consecutive colons can end a plain block key, with only the colon followed
+    by separation introducing the value.
+  spec:
+    130:ns-plain-char
+    194:c-l-block-map-implicit-value
   yaml: |
     ---
     key ends with two colons::: value

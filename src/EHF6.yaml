@@ -1,7 +1,13 @@
 ---
 - name: Tags for Flow Objects
   from: NimYAML tests
-  tags: tag flow mapping sequence
+  tags: flow mapping sequence tag unit
+  what:
+    Explicit tags apply to a flow mapping, a flow sequence value and a scalar
+    inside the sequence.
+  spec:
+    99:c-ns-shorthand-tag
+    161:ns-flow-node
   yaml: |
     !!map {
       k: !!seq

@@ -1,7 +1,13 @@
 ---
 - name: Literal block scalar with more spaces in first line
-  from: '@perlpunk'
-  tags: error literal whitespace
+  from: perlpunk
+  tags: error literal unit whitespace
+  what:
+    A leading blank line cannot be indented more than the first nonempty literal
+    block scalar line.
+  spec:
+    163:c-indentation-indicator
+    173:l-literal-content
   fail: true
   yaml: |
     ---

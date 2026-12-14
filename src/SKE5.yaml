@@ -1,7 +1,14 @@
 ---
 - name: Anchor before zero indented sequence
-  from: '@perlpunk'
-  tags: anchor indent sequence
+  from: perlpunk
+  tags: anchor indent sequence unit
+  what:
+    An indented anchor line can decorate a sequence whose dashes align with the
+    containing mapping key.
+  spec:
+    101:c-ns-anchor-property
+    201:seq-spaces
+    200:s-l+block-collection
   yaml: |
     ---
     seq:

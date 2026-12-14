@@ -1,7 +1,14 @@
 ---
 - name: Nested top level flow mapping
-  from: '@perlpunk'
-  tags: flow indent mapping sequence
+  from: perlpunk
+  tags: flow indent mapping sequence unit
+  what:
+    Nested flow sequences can open on one line, contain a scalar on another and
+    close before the surrounding flow mapping.
+  spec:
+    140:c-flow-mapping
+    137:c-flow-sequence
+    69:s-flow-line-prefix
   yaml: |
     { key: [[[
       value

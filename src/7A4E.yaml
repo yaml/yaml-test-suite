@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 7.6. Double Quoted Lines
   from: http://www.yaml.org/spec/1.2/spec.html#id2787994
-  tags: spec scalar upto-1.2 whitespace
+  tags: scalar spec unit upto-1.2 whitespace
+  what:
+    Multiline double-quoted content folds breaks, trims continuation prefixes
+    and retains the spaces inside its quote boundaries.
+  spec:
+    115:s-double-next-line
+    69:s-flow-line-prefix
   yaml: |
     " 1st non-empty
 

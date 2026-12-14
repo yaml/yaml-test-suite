@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 8.7. Literal Scalar
   from: http://www.yaml.org/spec/1.2/spec.html#id2795789
-  tags: spec literal scalar whitespace 1.3-err
+  tags: 1.3-err literal scalar spec unit whitespace
+  what:
+    A literal scalar preserves content line breaks and a tab after indentation,
+    then clips trailing empty lines.
+  spec:
+    170:c-l+literal
+    171:l-nb-literal-text
+    166:l-chomped-empty
   yaml: |
     |
      literal

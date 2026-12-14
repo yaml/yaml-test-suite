@@ -1,7 +1,13 @@
 ---
 - name: Invalid mapping after sequence
-  from: '@perlpunk'
-  tags: error mapping sequence
+  from: perlpunk
+  tags: error mapping sequence unit
+  what:
+    A block mapping entry at root indentation cannot follow entries in a root
+    block sequence.
+  spec:
+    183:l+block-sequence
+    184:c-l-block-seq-entry
   fail: true
   yaml: |
     - item1

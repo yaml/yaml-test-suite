@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 2.8. Play by Play Feed from a Game
   from: http://www.yaml.org/spec/1.2/spec.html#id2760519
-  tags: spec header
+  tags: header spec
+  what:
+    Explicit start and end markers delimit successive mapping documents whose
+    plain values include colon-containing times.
+  spec:
+    211:l-yaml-stream
+    204:c-document-end
+    187:l+block-mapping
   yaml: |
     ---
     time: 20:03:20

@@ -1,7 +1,12 @@
 ---
 - name: Multiline implicit keys
-  from: '@perlpunk'
-  tags: error mapping
+  from: perlpunk
+  tags: error mapping unit
+  what:
+    An implicit plain block key cannot continue across a physical line break.
+  spec:
+    154:ns-s-implicit-yaml-key
+    133:ns-plain-one-line
   fail: true
   yaml: |
     a\nb: 1

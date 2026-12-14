@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 2.4. Sequence of Mappings
   from: http://www.yaml.org/spec/1.2/spec.html#id2760193
-  tags: sequence mapping spec
+  tags: mapping sequence spec
+  what:
+    A block sequence contains mappings whose aligned fields can use different
+    amounts of separation space.
+  spec:
+    183:l+block-sequence
+    187:l+block-mapping
   yaml: |
     -
       name: Mark McGwire

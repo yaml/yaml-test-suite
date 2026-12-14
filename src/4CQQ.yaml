@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 2.18. Multi-line Flow Scalars
   from: http://www.yaml.org/spec/1.2/spec.html#id2761268
-  tags: spec scalar
+  tags: scalar spec unit
+  what:
+    Continuation breaks fold in plain and double-quoted scalars, and an escaped
+    newline remains a newline in the quoted value.
+  spec:
+    135:ns-plain-multi-line
+    116:nb-double-multi-line
   yaml: |
     plain:
       This unquoted scalar

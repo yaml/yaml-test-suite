@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 7.15. Flow Mappings
   from: http://www.yaml.org/spec/1.2/spec.html#id2791018
-  tags: spec flow mapping
+  tags: flow mapping spec unit
+  what:
+    Flow mappings permit varied separation around entry separators and an
+    optional trailing comma.
+  spec:
+    140:c-flow-mapping
+    141:ns-s-flow-map-entries
   yaml: |
     - { one : two , three: four , }
     - {five: six,seven : eight}

@@ -1,7 +1,13 @@
 ---
 - name: Leading tabs in double quoted
-  from: '@ingydotnet'
-  tags: double whitespace
+  from: ingydotnet
+  tags: double unit whitespace
+  what:
+    An escaped horizontal tab at the beginning of double-quoted continuation
+    content survives folding.
+  spec:
+    115:s-double-next-line
+    45:ns-esc-horizontal-tab
   yaml: |
     "1 leading
         \ttab"
@@ -16,7 +22,13 @@
   emit: |
     "1 leading \ttab"
 
-- yaml: |
+- what:
+    A backslash followed by a literal tab at the start of double-quoted
+    continuation content decodes to a tab.
+  spec:
+    115:s-double-next-line
+    45:ns-esc-horizontal-tab
+  yaml: |
     "2 leading
         \———»tab"
   tree: |
@@ -30,7 +42,13 @@
   emit: |
     "2 leading \ttab"
 
-- yaml: |
+- what:
+    An unescaped leading tab on a double-quoted continuation line is consumed
+    with the line prefix.
+  spec:
+    69:s-flow-line-prefix
+    115:s-double-next-line
+  yaml: |
     "3 leading
         ————»tab"
   tree: |
@@ -44,7 +62,13 @@
   emit: |
     "3 leading tab"
 
-- yaml: |
+- what:
+    An escaped tab and the spaces after it remain part of double-quoted
+    continuation content.
+  spec:
+    115:s-double-next-line
+    45:ns-esc-horizontal-tab
+  yaml: |
     "4 leading
         \t  tab"
   tree: |
@@ -58,7 +82,13 @@
   emit: |
     "4 leading \t  tab"
 
-- yaml: |
+- what:
+    A backslash followed by a literal tab preserves the tab and subsequent
+    spaces on a double-quoted continuation line.
+  spec:
+    115:s-double-next-line
+    45:ns-esc-horizontal-tab
+  yaml: |
     "5 leading
         \———»  tab"
   tree: |
@@ -72,7 +102,13 @@
   emit: |
     "5 leading \t  tab"
 
-- yaml: |
+- what:
+    An unescaped leading tab and subsequent spaces are consumed with the
+    double-quoted continuation prefix.
+  spec:
+    69:s-flow-line-prefix
+    115:s-double-next-line
+  yaml: |
     "6 leading
         ————»  tab"
   tree: |

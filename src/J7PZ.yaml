@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 2.26. Ordered Mappings
   from: http://www.yaml.org/spec/1.2/spec.html#id2761780
-  tags: spec mapping tag unknown-tag
+  tags: mapping spec tag unit unknown-tag
+  what:
+    An ordered-map tag applies to a block sequence containing one-pair mappings
+    in source order.
+  spec:
+    99:c-ns-shorthand-tag
+    183:l+block-sequence
+    195:ns-l-compact-mapping
   yaml: |
     # The !!omap tag is one of the optional types
     # introduced for YAML 1.1. In 1.2, it is not

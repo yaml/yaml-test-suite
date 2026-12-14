@@ -1,7 +1,14 @@
 ---
 - name: Allowed characters in plain scalars
-  from: '@perlpunk'
-  tags: scalar
+  from: perlpunk
+  tags: scalar unit
+  what:
+    Plain block values accept indicator characters in content and can start with
+    a question mark, colon or dash followed by safe text.
+  spec:
+    126:ns-plain-first
+    130:ns-plain-char
+    135:ns-plain-multi-line
   yaml: |
     safe: a!"#$%&'()*+,-./09:;<=>?@AZ[\]^_`az{|}~
          !"#$%&'()*+,-./09:;<=>?@AZ[\]^_`az{|}~

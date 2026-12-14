@@ -1,7 +1,14 @@
 ---
 - name: Tabs in various contexts
-  from: '@ingydotnet'
-  tags: whitespace
+  from: ingydotnet
+  tags: unit whitespace
+  what:
+    A tab at column zero cannot provide the indentation of a literal mapping
+    value.
+  spec:
+    63:s-indent
+    163:c-indentation-indicator
+    173:l-literal-content
   fail: true
   yaml: |
     foo: |
@@ -13,7 +20,13 @@
       +MAP
        =VAL :foo
 
-- yaml: |
+- what:
+    A tab after the required space is retained as the content of a literal
+    mapping value.
+  spec:
+    68:s-block-line-prefix
+    171:l-nb-literal-text
+  yaml: |
     foo: |
      ———»
     bar: 1
@@ -38,7 +51,12 @@
       ———»
     bar: 1
 
-- yaml: |
+- what:
+    A tab-only blank line can occur before an indented flow sequence entry.
+  spec:
+    70:l-empty
+    69:s-flow-line-prefix
+  yaml: |
     - [
     ————»
      foo
@@ -62,7 +80,12 @@
   dump: |
     - - foo
 
-- fail: true
+- what:
+    A tab alone cannot indent a nonempty flow sequence continuation line.
+  spec:
+    69:s-flow-line-prefix
+    63:s-indent
+  fail: true
   yaml: |
     - [
     ————»foo,
@@ -75,33 +98,72 @@
        +SEQ []
   json: null
 
-- fail: true
+- what:
+    A tab cannot supply the spaces for a compact nested sequence immediately
+    after the outer dash.
+  spec:
+    185:s-l+block-indented
+    186:ns-l-compact-sequence
+  fail: true
   yaml: |
     -———»-
 
-- fail: true
+- what:
+    A space followed by a tab cannot supply the indentation required by the
+    inner dash of a compact nested sequence.
+  spec:
+    185:s-l+block-indented
+    186:ns-l-compact-sequence
+  fail: true
   yaml: |
     - ——»-
 
-- fail: true
+- what:
+    A tab cannot indent a compact sequence used as an explicit block key.
+  spec:
+    190:c-l-block-map-explicit-key
+    185:s-l+block-indented
+  fail: true
   yaml: |
     ?———»-
 
-- fail: true
+- what:
+    A tab cannot indent a compact sequence used as an explicit block value.
+  spec:
+    191:l-block-map-explicit-value
+    185:s-l+block-indented
+  fail: true
   yaml: |
     ? -
     :———»-
 
-- fail: true
+- what:
+    A tab cannot indent a compact mapping used as an explicit block key.
+  spec:
+    190:c-l-block-map-explicit-key
+    195:ns-l-compact-mapping
+  fail: true
   yaml: |
     ?———»key:
 
-- fail: true
+- what:
+    A tab cannot indent a compact mapping used as an explicit block value.
+  spec:
+    191:l-block-map-explicit-value
+    195:ns-l-compact-mapping
+  fail: true
   yaml: |
     ? key:
     :———»key:
 
-- yaml: |
+- what:
+    A tab can separate a block sequence dash from a negative plain scalar
+    beginning with another dash.
+  spec:
+    66:s-separate-in-line
+    126:ns-plain-first
+    184:c-l-block-seq-entry
+  yaml: |
     -———»-1
   tree: |
     +STR

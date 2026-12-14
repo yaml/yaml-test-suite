@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 6.5. Empty Lines
   from: http://www.yaml.org/spec/1.2/spec.html#id2778971
-  tags: double literal spec scalar upto-1.2 whitespace
+  tags: double literal scalar spec unit upto-1.2 whitespace
+  what:
+    A whitespace-only continuation line contributes a newline in quoted flow
+    content, while clip chomping discards trailing empty literal lines.
+  spec:
+    70:l-empty
+    74:s-flow-folded
+    166:l-chomped-empty
   yaml: |
     Folding:
       "Empty line

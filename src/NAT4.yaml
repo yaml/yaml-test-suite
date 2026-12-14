@@ -1,7 +1,14 @@
 ---
 - name: Various empty or newline only quoted strings
-  from: '@perlpunk'
-  tags: double scalar single whitespace
+  from: perlpunk
+  tags: double scalar single unit whitespace
+  what:
+    Single- and double-quoted scalars with only whitespace fold a single break
+    to a space and longer runs to line feeds.
+  spec:
+    115:s-double-next-line
+    124:s-single-next-line
+    73:b-l-folded
   yaml: |
     ---
     a: '

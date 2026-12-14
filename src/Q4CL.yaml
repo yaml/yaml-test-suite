@@ -1,7 +1,13 @@
 ---
 - name: Trailing content after quoted value
-  from: '@perlpunk'
-  tags: error mapping double
+  from: perlpunk
+  tags: double error mapping unit
+  what:
+    Plain text after a complete double-quoted block mapping value on the same
+    line is invalid.
+  spec:
+    194:c-l-block-map-implicit-value
+    77:s-b-comment
   fail: true
   yaml: |
     key1: "quoted1"

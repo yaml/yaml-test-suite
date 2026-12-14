@@ -1,7 +1,14 @@
 ---
 - name: Various combinations of explicit block mappings
-  from: '@perlpunk'
+  from: perlpunk
   tags: explicit-key mapping sequence
+  what:
+    Explicit block mappings combine compact sequence and folded scalar keys with
+    empty, plain, folded and sequence values.
+  spec:
+    190:c-l-block-map-explicit-key
+    191:l-block-map-explicit-value
+    185:s-l+block-indented
   yaml: |
     complex1:
       ? - a

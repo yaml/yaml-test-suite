@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 5.6. Node Property Indicators
   from: http://www.yaml.org/spec/1.2/spec.html#id2773402
-  tags: local-tag spec tag alias
+  tags: alias local-tag spec tag unit
+  what:
+    A tag and anchor can decorate the same scalar, and a later alias can
+    reference that anchor.
+  spec:
+    96:c-ns-properties
+    104:c-ns-alias-node
   yaml: |
     anchored: !local &anchor value
     alias: *anchor

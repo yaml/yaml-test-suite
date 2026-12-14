@@ -1,7 +1,11 @@
 ---
 - name: Block Sequence in Block Sequence
   from: NimYAML tests
-  tags: sequence
+  tags: sequence unit
+  what:
+    A block sequence can start directly after an outer sequence indicator.
+  spec:
+    186:ns-l-compact-sequence
   yaml: |
     - - s1_i1
       - s1_i2

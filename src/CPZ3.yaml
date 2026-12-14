@@ -1,7 +1,13 @@
 ---
 - name: Doublequoted scalar starting with a tab
-  from: '@perlpunk'
-  tags: double scalar
+  from: perlpunk
+  tags: double scalar unit
+  what:
+    An escaped tab at the beginning of a double-quoted value is preserved as the
+    first character.
+  spec:
+    45:ns-esc-horizontal-tab
+    111:nb-double-one-line
   yaml: |
     ---
     tab: "\tstring"

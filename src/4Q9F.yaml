@@ -1,7 +1,14 @@
 ---
 - name: Folded Block Scalar [1.3]
   from: TS54, modified for YAML 1.3
-  tags: folded scalar 1.3-mod whitespace
+  tags: 1.3-mod folded scalar unit whitespace
+  what:
+    Folded scalar content folds ordinary text lines and preserves line breaks
+    represented by empty lines.
+  spec:
+    182:l-folded-content
+    70:l-empty
+    73:b-l-folded
   yaml: |
     --- >
      ab

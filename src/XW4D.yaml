@@ -1,7 +1,14 @@
 ---
 - name: Various Trailing Comments
-  from: '@perlpunk'
-  tags: comment explicit-key folded 1.3-err
+  from: perlpunk
+  tags: 1.3-err comment explicit-key folded
+  what:
+    Trailing comments occur after mapping values, explicit indicators, a
+    standalone anchor and a block scalar header.
+  spec:
+    77:s-b-comment
+    78:l-comment
+    162:c-b-block-header
   yaml: |
     a: "double
       quotes" # lala

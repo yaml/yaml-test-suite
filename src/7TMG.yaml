@@ -1,7 +1,13 @@
 ---
 - name: Comment in flow sequence before comma
-  from: '@perlpunk'
-  tags: comment flow sequence
+  from: perlpunk
+  tags: comment flow sequence unit
+  what:
+    A comment and a line break can separate a flow sequence entry from its
+    following comma.
+  spec:
+    138:ns-s-flow-seq-entries
+    81:s-separate-lines
   yaml: |
     ---
     [ word1

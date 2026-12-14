@@ -1,7 +1,13 @@
 ---
 - name: Implicit key followed by newline
-  from: '@perlpunk'
-  tags: error flow mapping sequence
+  from: perlpunk
+  tags: error flow mapping sequence unit
+  what:
+    An implicit compact flow pair cannot separate its plain key and colon with a
+    line break.
+  spec:
+    154:ns-s-implicit-yaml-key
+    152:ns-flow-pair-yaml-key-entry
   fail: true
   yaml: |
     ---

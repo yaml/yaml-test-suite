@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 6.7. Block Folding
   from: http://www.yaml.org/spec/1.2/spec.html#id2779603
-  tags: folded spec scalar whitespace 1.3-err
+  tags: 1.3-err folded scalar spec unit whitespace
+  what:
+    Folded block content preserves line breaks around a more-indented line
+    beginning with a tab after its required indentation.
+  spec:
+    182:l-folded-content
+    181:l-nb-diff-lines
   yaml: |
     >
       foo␣

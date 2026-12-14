@@ -1,7 +1,11 @@
 ---
 - name: Literal modifers
-  from: '@ingydotnet'
-  tags: literal scalar
+  from: ingydotnet
+  tags: literal scalar unit
+  what:
+    A block scalar indentation indicator cannot be zero.
+  spec:
+    163:c-indentation-indicator
   fail: true
   yaml: |
     --- |0
@@ -9,11 +13,23 @@
     +STR
      +DOC ---
 
-- fail: true
+- what:
+    A block scalar indentation indicator cannot have two digits.
+  spec:
+    163:c-indentation-indicator
+    162:c-b-block-header
+  fail: true
   yaml: |
     --- |10
 
-- yaml: |
+- what:
+    A literal scalar header can combine indentation one and strip chomping at
+    end of input.
+  spec:
+    162:c-b-block-header
+    163:c-indentation-indicator
+    164:c-chomping-indicator
+  yaml: |
     --- |1-∎
   tree: |
     +STR
@@ -26,7 +42,14 @@
   emit: |
     --- ""
 
-- yaml: |
+- what:
+    A literal scalar header can combine indentation one and keep chomping at end
+    of input.
+  spec:
+    162:c-b-block-header
+    163:c-indentation-indicator
+    164:c-chomping-indicator
+  yaml: |
     --- |1+∎
   tree: |
     +STR

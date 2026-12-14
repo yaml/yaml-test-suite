@@ -1,7 +1,14 @@
 ---
 - name: Node and Mapping Key Anchors [1.3]
   from: U3XV, modified for YAML 1.3
-  tags: anchor comment mapping 1.3-mod
+  tags: 1.3-mod anchor comment mapping
+  what:
+    Anchor placement around comments and line breaks distinguishes properties of
+    a mapping, its keys and its scalar values.
+  spec:
+    101:c-ns-anchor-property
+    200:s-l+block-collection
+    193:ns-s-block-map-implicit-key
   yaml: |
     ---
     top1: &node1

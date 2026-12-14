@@ -1,7 +1,13 @@
 ---
 - name: Plain Scalar looking like key, comment, anchor and tag
-  from: https://gist.github.com/anonymous/a98d50ce42a59b1e999552bea7a31f57 via @ingydotnet
-  tags: scalar
+  from: https://gist.github.com/anonymous/a98d50ce42a59b1e999552bea7a31f57 via ingydotnet
+  tags: scalar unit
+  what:
+    A colon and hash without separation stay in a plain scalar, and indicator
+    characters on its continuation line remain text.
+  spec:
+    130:ns-plain-char
+    135:ns-plain-multi-line
   yaml: |
     ---
     k:#foo

@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 6.2. Indentation Indicators
   from: http://www.yaml.org/spec/1.2/spec.html#id2778101
-  tags: explicit-key spec libyaml-err indent whitespace sequence upto-1.2
+  tags: explicit-key indent libyaml-err sequence spec unit upto-1.2 whitespace
+  what:
+    Spaces determine indentation in nested compact sequences, while tabs can
+    separate their indicators from content.
+  spec:
+    185:s-l+block-indented
+    66:s-separate-in-line
+    186:ns-l-compact-sequence
   yaml: |
     ? a
     : -»b

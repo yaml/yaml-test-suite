@@ -2,6 +2,13 @@
 - name: Tags for Root Objects
   from: NimYAML tests
   tags: explicit-key header mapping tag
+  what:
+    Tags following the document start apply to the mapping, sequence or
+    multiline scalar at the root of each document.
+  spec:
+    97:c-ns-tag-property
+    208:l-explicit-document
+    196:s-l+block-node
   yaml: |
     --- !!map
     ? a

@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 8.2. Block Indentation Indicator [1.3]
   from: R4YG, modified for YAML 1.3
-  tags: spec literal folded scalar libyaml-err 1.3-mod whitespace
+  tags: 1.3-mod folded libyaml-err literal scalar spec unit whitespace
+  what:
+    Block scalars support explicit indentation and indentation inferred from the
+    first content line.
+  spec:
+    163:c-indentation-indicator
+    173:l-literal-content
+    182:l-folded-content
   yaml: |
     - |
      detected

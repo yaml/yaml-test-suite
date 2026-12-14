@@ -1,7 +1,12 @@
 ---
 - name: Spec Example 2.3. Mapping Scalars to Sequences
   from: http://www.yaml.org/spec/1.2/spec.html#id2759963
-  tags: spec mapping sequence
+  tags: mapping sequence spec unit
+  what:
+    Two block mapping keys can each have their own indented sequence value.
+  spec:
+    194:c-l-block-map-implicit-value
+    183:l+block-sequence
   yaml: |
     american:
       - Boston Red Sox

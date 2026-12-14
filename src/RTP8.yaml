@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 9.2. Document Markers
   from: http://www.yaml.org/spec/1.2/spec.html#id2800866
-  tags: spec header footer
+  tags: footer header spec unit
+  what:
+    A version directive precedes an explicit start marker, and a separated
+    comment may follow the matching end marker.
+  spec:
+    209:l-directive-document
+    203:c-directives-end
+    204:c-document-end
   yaml: |
     %YAML 1.2
     ---

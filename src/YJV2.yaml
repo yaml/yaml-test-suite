@@ -1,7 +1,13 @@
 ---
 - name: Dash in flow sequence
-  from: '@ingydotnet'
-  tags: flow sequence
+  from: ingydotnet
+  tags: flow sequence unit
+  what:
+    A dash immediately before a closing bracket cannot form a plain flow
+    sequence entry.
+  spec:
+    126:ns-plain-first
+    129:ns-plain-safe-in
   fail: true
   yaml: |
     [-]

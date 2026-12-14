@@ -1,7 +1,14 @@
 ---
 - name: Various combinations of tags and anchors
-  from: '@perlpunk'
-  tags: anchor mapping 1.3-err tag
+  from: perlpunk
+  tags: 1.3-err anchor mapping tag
+  what:
+    Anchors and tags can appear in either order and on separate lines, and each
+    applies to its intended scalar, key or collection.
+  spec:
+    96:c-ns-properties
+    101:c-ns-anchor-property
+    97:c-ns-tag-property
   yaml: |
     ---
     &a1

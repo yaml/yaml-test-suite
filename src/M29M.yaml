@@ -1,7 +1,13 @@
 ---
 - name: Literal Block Scalar
   from: NimYAML tests
-  tags: literal scalar whitespace
+  tags: literal scalar unit whitespace
+  what:
+    Literal content retains internal line breaks and spaces beyond indentation,
+    then clip discards extra trailing empty lines.
+  spec:
+    173:l-literal-content
+    166:l-chomped-empty
   yaml: |
     a: |
      ab

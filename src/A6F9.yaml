@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 8.4. Chomping Final Line Break
   from: http://www.yaml.org/spec/1.2/spec.html#id2795034
-  tags: spec literal scalar
+  tags: literal scalar spec unit
+  what:
+    Strip removes a literal scalar's last line break, while clip and keep retain
+    it.
+  spec:
+    165:b-chomped-last
+    164:c-chomping-indicator
   yaml: |
     strip: |-
       text

@@ -1,7 +1,13 @@
 ---
 - name: Flow Sequence in Block Mapping
   from: NimYAML tests
-  tags: flow sequence mapping
+  tags: flow mapping sequence unit
+  what:
+    A flow sequence on the same line as a block mapping key is parsed as its
+    value.
+  spec:
+    194:c-l-block-map-implicit-value
+    137:c-flow-sequence
   yaml: |
     a: [b, c]
   tree: |

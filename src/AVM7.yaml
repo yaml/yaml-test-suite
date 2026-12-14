@@ -1,7 +1,11 @@
 ---
 - name: Empty Stream
   from: https://github.com/ingydotnet/yaml-pegex-pm/blob/master/test/misc.tml
-  tags: edge
+  tags: edge unit
+  what:
+    A zero-byte stream emits a stream start and end without any document.
+  spec:
+    211:l-yaml-stream
   yaml: |
     ∎
   tree: |

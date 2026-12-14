@@ -1,7 +1,13 @@
 ---
 - name: Zero indented block scalar
-  from: '@perlpunk'
-  tags: folded indent scalar
+  from: perlpunk
+  tags: folded indent scalar unit
+  what:
+    A root folded scalar started after a document marker accepts content at
+    column zero in this fixture.
+  spec:
+    174:c-l+folded
+    182:l-folded-content
   yaml: |
     --- >
     line1

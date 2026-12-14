@@ -1,7 +1,12 @@
 ---
 - name: Flow Mapping in Block Sequence
   from: NimYAML tests
-  tags: mapping sequence flow
+  tags: flow mapping sequence unit
+  what:
+    A braced flow mapping can be an entry of a block sequence.
+  spec:
+    140:c-flow-mapping
+    184:c-l-block-seq-entry
   yaml: |
     - {a: b}
   tree: |

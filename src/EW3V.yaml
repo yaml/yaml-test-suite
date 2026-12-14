@@ -1,7 +1,13 @@
 ---
 - name: Wrong indendation in mapping
-  from: '@perlpunk'
-  tags: error mapping indent
+  from: perlpunk
+  tags: error indent mapping unit
+  what:
+    A more-indented key cannot continue a mapping after the preceding key
+    already has a plain value.
+  spec:
+    187:l+block-mapping
+    63:s-indent
   fail: true
   yaml: |
     k1: v1

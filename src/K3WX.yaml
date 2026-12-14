@@ -1,7 +1,14 @@
 ---
 - name: Colon and adjacent value after comment on next line
   from: <Source URL or description>
-  tags: comment flow mapping
+  tags: comment flow mapping unit
+  what:
+    A comment after a quoted flow key can precede the next-line colon and
+    adjacent value.
+  spec:
+    148:c-ns-flow-map-json-key-entry
+    149:c-ns-flow-map-adjacent-value
+    77:s-b-comment
   yaml: |
     ---
     { "foo" # comment

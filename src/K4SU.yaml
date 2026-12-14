@@ -1,7 +1,13 @@
 ---
 - name: Multiple Entry Block Sequence
   from: https://github.com/ingydotnet/yaml-pegex-pm/blob/master/test/sequence.tml
-  tags: sequence
+  tags: sequence unit
+  what:
+    Several aligned dash indicators form one block sequence containing the
+    corresponding scalar entries.
+  spec:
+    183:l+block-sequence
+    184:c-l-block-seq-entry
   yaml: |
     - foo
     - bar

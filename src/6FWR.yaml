@@ -1,7 +1,13 @@
 ---
 - name: Block Scalar Keep
   from: NimYAML tests
-  tags: literal scalar whitespace
+  tags: literal scalar unit whitespace
+  what:
+    Keep chomping preserves trailing literal lines, including spaces beyond the
+    content indentation.
+  spec:
+    168:l-keep-empty
+    173:l-literal-content
   yaml: |
     --- |+
      ab

@@ -1,7 +1,12 @@
 ---
 - name: Flow sequence without closing bracket
-  from: '@perlpunk'
-  tags: error flow sequence
+  from: perlpunk
+  tags: error flow sequence unit
+  what:
+    A nested closing bracket cannot also close its enclosing flow sequence.
+  spec:
+    137:c-flow-sequence
+    138:ns-s-flow-seq-entries
   fail: true
   yaml: |
     ---

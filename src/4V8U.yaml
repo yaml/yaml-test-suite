@@ -1,7 +1,11 @@
 ---
 - name: Plain scalar with backslashes
-  from: '@perlpunk'
-  tags: scalar
+  from: perlpunk
+  tags: scalar unit
+  what:
+    Backslashes in a plain scalar are preserved literally.
+  spec:
+    130:ns-plain-char
   yaml: |
     ---
     plain\value\with\backslashes

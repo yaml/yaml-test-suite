@@ -1,7 +1,13 @@
 ---
 - name: Invalid nested mapping
-  from: '@perlpunk'
-  tags: error mapping
+  from: perlpunk
+  tags: error mapping unit
+  what:
+    A quoted scalar used as an inline block mapping value cannot be followed by
+    a colon to form another block mapping.
+  spec:
+    194:c-l-block-map-implicit-value
+    196:s-l+block-node
   fail: true
   yaml: |
     ---

@@ -1,7 +1,12 @@
 ---
 - name: Anchor with colon in the middle
-  from: '@perlpunk'
-  tags: anchor
+  from: perlpunk
+  tags: anchor unit
+  what:
+    A colon in the middle of an anchor name remains part of the name.
+  spec:
+    102:ns-anchor-char
+    103:ns-anchor-name
   yaml: |
     ---
     key: &an:chor value

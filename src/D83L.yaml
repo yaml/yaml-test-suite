@@ -1,7 +1,14 @@
 ---
 - name: Block scalar indicator order
-  from: '@perlpunk'
-  tags: indent literal
+  from: perlpunk
+  tags: indent literal unit
+  what:
+    A block scalar header accepts the indentation and chomping indicators in
+    either order.
+  spec:
+    162:c-b-block-header
+    163:c-indentation-indicator
+    164:c-chomping-indicator
   yaml: |
     - |2-
       explicit indent and chomp

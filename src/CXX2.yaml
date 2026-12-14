@@ -1,7 +1,13 @@
 ---
 - name: Mapping with anchor on document start line
-  from: '@perlpunk'
-  tags: anchor error header mapping
+  from: perlpunk
+  tags: anchor error header mapping unit
+  what:
+    An anchor on the start marker line cannot make a same-line block mapping
+    valid.
+  spec:
+    208:l-explicit-document
+    200:s-l+block-collection
   fail: true
   yaml: |
     --- &anchor a: b

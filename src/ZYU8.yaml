@@ -5,8 +5,14 @@
     them when we'll likely make them invalid later.
   also: MU58
   name: Directive variants
-  from: '@ingydotnet'
+  from: ingydotnet
   tags: directive
+  what:
+    Without separation after YAML, a version-like suffix becomes part of a
+    reserved directive name.
+  spec:
+    83:ns-reserved-directive
+    84:ns-directive-name
   yaml: |
     %YAML1.1
     ---
@@ -19,14 +25,33 @@
   json: |
     null
 
-- yaml: |
+- what:
+    A punctuation-only directive name is covered by the reserved directive
+    production.
+  spec:
+    83:ns-reserved-directive
+    84:ns-directive-name
+  yaml: |
     %***
     ---
 
-- yaml: |
+- what:
+    The legacy fixture treats a YAML directive carrying two version-like
+    parameters as reserved.
+  spec:
+    86:ns-yaml-directive
+    83:ns-reserved-directive
+    85:ns-directive-parameter
+  yaml: |
     %YAML 1.1 1.2
     ---
 
-- yaml: |
+- what:
+    The version production allows a minor version containing more than one
+    decimal digit before an empty explicit document.
+  spec:
+    86:ns-yaml-directive
+    87:ns-yaml-version
+  yaml: |
     %YAML 1.12345
     ---

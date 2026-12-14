@@ -1,7 +1,13 @@
 ---
 - name: Two scalar docs with trailing comments
-  from: '@ingydotnet'
-  tags: comment
+  from: ingydotnet
+  tags: comment unit
+  what:
+    Separated trailing comments in consecutive one-line explicit scalar
+    documents are excluded from each scalar.
+  spec:
+    208:l-explicit-document
+    77:s-b-comment
   yaml: |
     --- foo  # comment
     --- foo  # comment

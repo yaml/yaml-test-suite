@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 6.26. Tag Shorthands
   from: http://www.yaml.org/spec/1.2/spec.html#id2785009
-  tags: spec tag local-tag
+  tags: local-tag spec tag unit
+  what:
+    Local, secondary and named tag handles expand in sequence entries, including
+    a percent-escaped suffix.
+  spec:
+    99:c-ns-shorthand-tag
+    40:ns-tag-char
+    39:ns-uri-char
   yaml: |
     %TAG !e! tag:example.com,2000:app/
     ---

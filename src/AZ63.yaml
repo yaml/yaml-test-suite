@@ -1,7 +1,13 @@
 ---
 - name: Sequence With Same Indentation as Parent Mapping
   from: NimYAML tests
-  tags: indent mapping sequence
+  tags: indent mapping sequence unit
+  what:
+    A block sequence used as a mapping value may align its dashes with the key
+    before the mapping resumes.
+  spec:
+    201:seq-spaces
+    183:l+block-sequence
   yaml: |
     one:
     - 2

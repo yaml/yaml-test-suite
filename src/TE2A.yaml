@@ -1,7 +1,12 @@
 ---
 - name: Spec Example 8.16. Block Mappings
   from: http://www.yaml.org/spec/1.2/spec.html#id2798147
-  tags: spec mapping
+  tags: mapping spec unit
+  what:
+    An indented one-pair mapping becomes the value of the outer mapping key.
+  spec:
+    194:c-l-block-map-implicit-value
+    187:l+block-mapping
   yaml: |
     block mapping:
      key: value

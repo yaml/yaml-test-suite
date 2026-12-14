@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 8.6. Empty Scalar Chomping
   from: http://www.yaml.org/spec/1.2/spec.html#id2795596
-  tags: spec folded literal whitespace
+  tags: folded literal spec unit whitespace
+  what:
+    An empty block scalar is empty with strip or clip, while keep preserves
+    trailing empty line breaks.
+  spec:
+    166:l-chomped-empty
+    164:c-chomping-indicator
   yaml: |
     strip: >-
 

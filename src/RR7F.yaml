@@ -1,7 +1,13 @@
 ---
 - name: Mixed Block Mapping (implicit to explicit)
   from: NimYAML tests
-  tags: explicit-key mapping
+  tags: explicit-key mapping unit
+  what:
+    An implicit mapping entry can be followed by an explicit entry at the same
+    indentation, with both in one mapping.
+  spec:
+    188:ns-l-block-map-entry
+    189:c-l-block-map-explicit-entry
   yaml: |
     a: 4.2
     ? d

@@ -1,7 +1,13 @@
 ---
 - name: Allowed characters in keys
-  from: '@perlpunk'
-  tags: mapping scalar
+  from: perlpunk
+  tags: mapping scalar unit
+  what:
+    Plain block keys allow indicator characters in non-indicator positions,
+    including a hash without preceding separation.
+  spec:
+    126:ns-plain-first
+    130:ns-plain-char
   yaml: |
     a!"#$%&'()*+,-./09:;<=>?@AZ[\]^_`az{|}~: safe
     ?foo: safe question mark

@@ -1,7 +1,13 @@
 ---
 - name: Construct Binary
   from: https://github.com/yaml/pyyaml/blob/master/tests/data/construct-binary-py2.data
-  tags: tag unknown-tag
+  tags: tag unit unknown-tag
+  what:
+    A binary tag applies to the quoted Base64 scalar, and escaped physical line
+    breaks join the encoded chunks.
+  spec:
+    99:c-ns-shorthand-tag
+    112:s-double-escaped
   yaml: |
     canonical: !!binary "\
      R0lGODlhDAAMAIQAAP//9/X17unp5WZmZgAAAOfn515eXvPz7Y6OjuDg4J+fn5\

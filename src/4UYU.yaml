@@ -1,7 +1,13 @@
 ---
 - name: Colon in Double Quoted String
   from: NimYAML tests
-  tags: mapping scalar 1.3-err
+  tags: 1.3-err mapping scalar unit
+  what:
+    Colons followed by spaces remain content inside a double-quoted scalar,
+    including after an escaped double quote.
+  spec:
+    111:nb-double-one-line
+    52:ns-esc-double-quote
   yaml: |
     "foo: bar\": baz"
   tree: |

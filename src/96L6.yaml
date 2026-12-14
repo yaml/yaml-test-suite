@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 2.14. In the folded scalars, newlines become spaces
   from: http://www.yaml.org/spec/1.2/spec.html#id2761032
-  tags: spec folded scalar
+  tags: folded scalar spec unit
+  what:
+    A folded block scalar turns the breaks between equally indented text lines
+    into spaces.
+  spec:
+    72:b-as-space
+    176:l-nb-folded-lines
   yaml: |
     --- >
       Mark McGwire's

@@ -1,7 +1,13 @@
 ---
 - name: Lookahead test cases
   from: NimYAML tests
-  tags: mapping edge
+  tags: edge mapping unit
+  what:
+    Quote and bracket characters inside plain block keys are consumed as scalar
+    text.
+  spec:
+    130:ns-plain-char
+    193:ns-s-block-map-implicit-key
   yaml: |
     - bla"keks: foo
     - bla]keks: foo

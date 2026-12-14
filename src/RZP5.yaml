@@ -1,7 +1,14 @@
 ---
 - name: Various Trailing Comments [1.3]
   from: XW4D, modified for YAML 1.3
-  tags: anchor comment folded mapping 1.3-mod
+  tags: 1.3-mod anchor comment folded mapping
+  what:
+    Trailing comments can follow quoted and plain values, explicit mapping
+    indicators, node properties and block scalar headers.
+  spec:
+    77:s-b-comment
+    78:l-comment
+    162:c-b-block-header
   yaml: |
     a: "double
       quotes" # lala

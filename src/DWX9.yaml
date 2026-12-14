@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 8.8. Literal Content
   from: http://www.yaml.org/spec/1.2/spec.html#id2796118
-  tags: spec literal scalar comment whitespace 1.3-err
+  tags: 1.3-err comment literal scalar spec unit whitespace
+  what:
+    Literal content preserves spaces beyond indentation and internal blank
+    lines, then clips trailing blank lines before a comment.
+  spec:
+    173:l-literal-content
+    166:l-chomped-empty
+    169:l-trail-comments
   yaml: |
     |
     ␣

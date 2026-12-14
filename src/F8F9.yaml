@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 8.5. Chomping Trailing Lines
   from: http://www.yaml.org/spec/1.2/spec.html#id2795435
-  tags: spec literal scalar comment
+  tags: comment literal scalar spec unit
+  what:
+    Strip, clip and keep affect blank lines before trailing comments, while an
+    indented hash line inside the scalar is retained.
+  spec:
+    167:l-strip-empty
+    168:l-keep-empty
+    169:l-trail-comments
   yaml: |2
      # Strip
       # Comments:

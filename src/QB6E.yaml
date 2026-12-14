@@ -1,7 +1,13 @@
 ---
 - name: Wrong indented multiline quoted scalar
-  from: '@perlpunk'
-  tags: double error indent
+  from: perlpunk
+  tags: double error indent unit
+  what:
+    Unindented lines cannot continue a double-quoted scalar used as a block
+    mapping value.
+  spec:
+    69:s-flow-line-prefix
+    116:nb-double-multi-line
   fail: true
   yaml: |
     ---

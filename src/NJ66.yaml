@@ -1,7 +1,13 @@
 ---
 - name: Multiline plain flow mapping key
-  from: '@perlpunk'
-  tags: flow mapping
+  from: perlpunk
+  tags: flow mapping unit
+  what:
+    A plain flow mapping key can span multiple physical lines before its value
+    indicator.
+  spec:
+    145:ns-flow-map-yaml-key-entry
+    135:ns-plain-multi-line
   yaml: |
     ---
     - { single line: value}

@@ -1,7 +1,14 @@
 ---
 - name: Explicit key and value seperated by comment
-  from: '@perlpunk'
-  tags: comment explicit-key mapping
+  from: perlpunk
+  tags: comment explicit-key mapping unit
+  what:
+    A comment line can occur between the key and value indicators of an explicit
+    block pair.
+  spec:
+    190:c-l-block-map-explicit-key
+    191:l-block-map-explicit-value
+    78:l-comment
   yaml: |
     ---
     ? key

@@ -1,7 +1,13 @@
 ---
 - name: Whitespace around colon in mappings
-  from: '@perlpunk'
-  tags: alias mapping whitespace
+  from: perlpunk
+  tags: alias mapping unit whitespace
+  what:
+    Block mapping keys allow separation before the value indicator whether they
+    are plain, quoted or aliases.
+  spec:
+    66:s-separate-in-line
+    193:ns-s-block-map-implicit-key
   yaml: |
     "top1" :␣
       "key1" : &alias1 scalar1

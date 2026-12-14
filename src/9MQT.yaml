@@ -1,7 +1,13 @@
 ---
 - name: Scalar doc with '...' in content
-  from: '@ingydotnet'
-  tags: double scalar
+  from: ingydotnet
+  tags: double scalar unit
+  what:
+    An unindented line starting with three dots followed by a non-separation
+    character remains double-quoted scalar content.
+  spec:
+    206:c-forbidden
+    116:nb-double-multi-line
   yaml: |
     --- "a
     ...x
@@ -19,7 +25,13 @@
   emit: |
     --- "a ...x b"
 
-- fail: true
+- what:
+    Three dots followed by a space at the start of a quoted continuation line
+    are a forbidden document marker.
+  spec:
+    206:c-forbidden
+    116:nb-double-multi-line
+  fail: true
   yaml: |
     --- "a
     ... x

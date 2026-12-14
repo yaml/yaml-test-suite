@@ -1,7 +1,13 @@
 ---
 - name: Trailing spaces after flow collection
-  tags: flow whitespace
-  from: '@ingydotnet'
+  tags: flow unit whitespace
+  what:
+    Trailing spaces after a root flow collection and a whitespace-only line at
+    end of input do not become content.
+  spec:
+    77:s-b-comment
+    78:l-comment
+  from: ingydotnet
   yaml: |2
       [1, 2, 3]␣␣
     ␣␣∎

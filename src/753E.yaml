@@ -1,7 +1,13 @@
 ---
 - name: Block Scalar Strip [1.3]
   from: MYW6, modified for YAML 1.3
-  tags: literal scalar 1.3-mod whitespace
+  tags: 1.3-mod literal scalar unit whitespace
+  what:
+    Strip chomping discards the final break and trailing blank lines of a
+    literal scalar before a document end marker.
+  spec:
+    167:l-strip-empty
+    165:b-chomped-last
   yaml: |
     --- |-
      ab

@@ -1,7 +1,12 @@
 ---
 - name: Document with footer
   from: https://github.com/ingydotnet/yaml-pegex-pm/blob/master/test/footer.tml
-  tags: mapping footer
+  tags: footer mapping unit
+  what:
+    A document end marker after a block mapping ends that document explicitly.
+  spec:
+    204:c-document-end
+    205:l-document-suffix
   yaml: |
     aaa: bbb
     ...

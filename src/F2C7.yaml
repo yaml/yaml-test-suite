@@ -1,7 +1,13 @@
 ---
 - name: Anchors and Tags
   from: NimYAML tests
-  tags: anchor tag
+  tags: anchor tag unit
+  what:
+    A scalar sequence entry can use a tag and anchor in either order or use
+    either property alone.
+  spec:
+    96:c-ns-properties
+    184:c-l-block-seq-entry
   yaml: |2
      - &a !!str a
      - !!int 2

@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 6.20. Tag Handles
   from: http://www.yaml.org/spec/1.2/spec.html#id2783195
-  tags: spec directive tag unknown-tag
+  tags: directive spec tag unit unknown-tag
+  what:
+    A named handle introduced by a tag directive expands into the declared
+    prefix and the shorthand suffix.
+  spec:
+    92:c-named-tag-handle
+    88:ns-tag-directive
+    99:c-ns-shorthand-tag
   yaml: |
     %TAG !e! tag:example.com,2000:app/
     ---

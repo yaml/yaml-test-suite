@@ -1,7 +1,14 @@
 ---
 - name: Single block sequence with anchor and explicit document start
-  from: '@perlpunk'
-  tags: anchor header sequence
+  from: perlpunk
+  tags: anchor header sequence unit
+  what:
+    An anchor on the document start line attaches to a block sequence beginning
+    on the next line.
+  spec:
+    208:l-explicit-document
+    101:c-ns-anchor-property
+    200:s-l+block-collection
   yaml: |
     --- &sequence
     - a

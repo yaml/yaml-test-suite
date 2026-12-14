@@ -1,6 +1,12 @@
 - name: Directive variants
-  from: '@ingydotnet'
-  tags: directive
+  from: ingydotnet
+  tags: directive unit
+  what:
+    A hash adjacent to the version number cannot begin the trailing comment of a
+    YAML directive.
+  spec:
+    86:ns-yaml-directive
+    77:s-b-comment
   also: ZYU8
   fail: true
   yaml: |
@@ -9,7 +15,13 @@
   tree: |
     +STR
 
-- fail: true
+- what:
+    A second YAML directive cannot start another document until an end marker
+    terminates the first.
+  spec:
+    205:l-document-suffix
+    209:l-directive-document
+  fail: true
   yaml: |
     %YAML 1.2
     ---
@@ -17,7 +29,12 @@
     ---
   dump: null
 
-- yaml: |
+- what:
+    Multiple spaces may separate the YAML directive name from its version.
+  spec:
+    86:ns-yaml-directive
+    66:s-separate-in-line
+  yaml: |
     %YAML  1.1
     ---
   tree: |
@@ -31,19 +48,42 @@
   dump: |
     ---
 
-- yaml: |
+- what:
+    Spaces and tabs may separate the YAML directive name from its version.
+  spec:
+    86:ns-yaml-directive
+    66:s-separate-in-line
+  yaml: |
     %YAML ——» 1.1
     ---
 
-- yaml: |
+- what:
+    A comment separated by spaces can follow the version number on a YAML
+    directive line.
+  spec:
+    86:ns-yaml-directive
+    77:s-b-comment
+  yaml: |
     %YAML 1.1  # comment
     ---
 
-- note: These 2 are reserved directives
+- what:
+    A directive with a name shorter than YAML is recognized as a reserved
+    directive.
+  spec:
+    83:ns-reserved-directive
+    84:ns-directive-name
+  note: These 2 are reserved directives
   yaml: |
     %YAM 1.1
     ---
 
-- yaml: |
+- what:
+    A directive with a name beginning with YAML plus another letter is
+    recognized as a reserved directive.
+  spec:
+    83:ns-reserved-directive
+    84:ns-directive-name
+  yaml: |
     %YAMLL 1.1
     ---

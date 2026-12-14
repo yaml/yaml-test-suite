@@ -1,7 +1,12 @@
 ---
 - name: Single block sequence with anchor
-  from: '@perlpunk'
-  tags: anchor sequence
+  from: perlpunk
+  tags: anchor sequence unit
+  what:
+    An anchor on a separate preceding line applies to the root block sequence.
+  spec:
+    101:c-ns-anchor-property
+    200:s-l+block-collection
   yaml: |
     &sequence
     - a

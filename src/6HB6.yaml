@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 6.1. Indentation Spaces
   from: http://www.yaml.org/spec/1.2/spec.html#id2777865
-  tags: comment flow spec indent upto-1.2 whitespace
+  tags: comment flow indent spec upto-1.2 whitespace
+  what:
+    Leading spaces in comment, block scalar and flow collection lines serve
+    different roles in determining indentation.
+  spec:
+    63:s-indent
+    69:s-flow-line-prefix
+    78:l-comment
   yaml: |2
       # Leading comment line spaces are
        # neither content nor indentation.

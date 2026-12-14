@@ -1,7 +1,12 @@
 ---
 - name: Tags in Block Sequence
   from: NimYAML tests
-  tags: tag sequence
+  tags: sequence tag unit
+  what:
+    Explicit scalar tags apply to individual block sequence entries.
+  spec:
+    184:c-l-block-seq-entry
+    99:c-ns-shorthand-tag
   yaml: |2
      - !!str a
      - b

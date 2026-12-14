@@ -1,7 +1,14 @@
 ---
 - name: Spec Example 9.4. Explicit Documents
   from: http://www.yaml.org/spec/1.2/spec.html#id2801448
-  tags: flow spec header footer comment
+  tags: comment flow footer header spec unit
+  what:
+    An explicit stream can have a document with a multiline plain flow mapping
+    key followed by an empty document.
+  spec:
+    208:l-explicit-document
+    106:e-node
+    135:ns-plain-multi-line
   yaml: |
     ---
     { matches

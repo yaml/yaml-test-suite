@@ -1,7 +1,14 @@
 ---
 - name: Wrong indented flow sequence
-  from: '@perlpunk'
-  tags: error flow indent sequence
+  from: perlpunk
+  tags: error flow indent sequence unit
+  what:
+    Flow sequence continuation lines in a block mapping value must meet the
+    required indentation.
+  spec:
+    69:s-flow-line-prefix
+    81:s-separate-lines
+    137:c-flow-sequence
   fail: true
   yaml: |
     ---

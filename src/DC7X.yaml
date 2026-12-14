@@ -1,7 +1,13 @@
 ---
 - name: Various trailing tabs
-  from: '@perlpunk'
-  tags: comment whitespace
+  from: perlpunk
+  tags: comment unit whitespace
+  what:
+    Trailing tabs are discarded as separation after values, after a mapping
+    colon and before a comment.
+  spec:
+    66:s-separate-in-line
+    77:s-b-comment
   yaml: |
     a: b———»
     seq:———»

@@ -1,7 +1,13 @@
 ---
 - name: Spec Example 2.2. Mapping Scalars to Scalars
   from: http://www.yaml.org/spec/1.2/spec.html#id2759963
-  tags: spec scalar comment
+  tags: comment scalar spec unit
+  what:
+    A block mapping can have aligned scalar values followed by separated inline
+    comments.
+  spec:
+    192:ns-l-block-map-implicit-entry
+    77:s-b-comment
   yaml: |
     hr:  65    # Home runs
     avg: 0.278 # Batting average

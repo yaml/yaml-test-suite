@@ -1,7 +1,12 @@
 ---
 - name: Flow Sequence in Flow Sequence
   from: NimYAML tests
-  tags: sequence flow
+  tags: flow sequence unit
+  what:
+    A nested flow sequence is one item of the enclosing flow sequence.
+  spec:
+    137:c-flow-sequence
+    139:ns-flow-seq-entry
   yaml: |
     [a, [b, c]]
   tree: |

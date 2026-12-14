@@ -1,7 +1,12 @@
 ---
 - name: Flow Sequence
   from: https://github.com/ingydotnet/yaml-pegex-pm/blob/master/test/sequence.tml
-  tags: flow sequence
+  tags: flow sequence unit
+  what:
+    Comma-separated plain scalars form one flow sequence in source order.
+  spec:
+    137:c-flow-sequence
+    138:ns-s-flow-seq-entries
   yaml: |
     [foo, bar, 42]
   tree: |

@@ -1,7 +1,13 @@
 ---
 - name: Literal scalars
-  from: '@ingydotnet'
-  tags: indent literal
+  from: ingydotnet
+  tags: indent literal unit
+  what:
+    Explicit and inferred indentation remove the same prefix from equivalent
+    literal mapping values.
+  spec:
+    163:c-indentation-indicator
+    173:l-literal-content
   yaml: |
     - aaa: |2
         xxx

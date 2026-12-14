@@ -1,7 +1,13 @@
 ---
 - name: Implicit key followed by newline and adjacent value
-  from: '@perlpunk'
-  tags: error flow mapping sequence
+  from: perlpunk
+  tags: error flow mapping sequence unit
+  what:
+    A compact pair in a flow sequence cannot put the adjacent-value colon on a
+    new line after its implicit quoted key.
+  spec:
+    155:c-s-implicit-json-key
+    153:c-ns-flow-pair-json-key-entry
   fail: true
   yaml: |
     [ "key"
