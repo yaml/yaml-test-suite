@@ -1,0 +1,61 @@
+---
+- name: Empty explicit key and value in flow sequences
+  from: '@ndreno'
+  tags: empty-key explicit-key flow mapping sequence
+  yaml: |
+    - [ ? : ]
+    - [? :]
+    - [a, ? :, b]
+  tree: |
+    +STR
+     +DOC
+      +SEQ
+       +SEQ []
+        +MAP {}
+         =VAL :
+         =VAL :
+        -MAP
+       -SEQ
+       +SEQ []
+        +MAP {}
+         =VAL :
+         =VAL :
+        -MAP
+       -SEQ
+       +SEQ []
+        =VAL :a
+        +MAP {}
+         =VAL :
+         =VAL :
+        -MAP
+        =VAL :b
+       -SEQ
+      -SEQ
+     -DOC
+    -STR
+
+- name: Empty explicit key with a value in flow sequences
+  from: '@ndreno'
+  tags: empty-key explicit-key flow mapping sequence
+  yaml: |
+    - [ ? : value ]
+    - [? : value]
+  tree: |
+    +STR
+     +DOC
+      +SEQ
+       +SEQ []
+        +MAP {}
+         =VAL :
+         =VAL :value
+        -MAP
+       -SEQ
+       +SEQ []
+        +MAP {}
+         =VAL :
+         =VAL :value
+        -MAP
+       -SEQ
+      -SEQ
+     -DOC
+    -STR
