@@ -1,0 +1,27 @@
+---
+- name: Literal and escaped U+0085 in double quoted scalars
+  from: https://github.com/yaml/yaml-test-suite/issues/183
+  tags: double scalar sequence whitespace
+  # Use an outer escape so the first input contains a literal NEL.
+  yaml: "- \"a\u0085b\"\n\
+         - \"a\\Nb\"\n\
+         - \"a\n  b\"\n"
+  tree: "+STR\n\
+         +DOC\n\
+         +SEQ\n\
+         =VAL \"a\u0085b\n\
+         =VAL \"a\u0085b\n\
+         =VAL \"a b\n\
+         -SEQ\n\
+         -DOC\n\
+         -STR\n"
+  json: |
+    [
+      "a\u0085b",
+      "a\u0085b",
+      "a b"
+    ]
+  emit: |
+    - "a\Nb"
+    - "a\Nb"
+    - "a b"
